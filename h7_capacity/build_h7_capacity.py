@@ -217,10 +217,10 @@ def plot_figure(rows: list[dict], output: Path) -> None:
     figure.legend(handles=legend, loc='lower center', bbox_to_anchor=(0.53, 0.026),
                   ncol=4, columnspacing=1.25, handletextpad=0.55, frameon=False, fontsize=8.8)
     title = 'Anchored baseline capacity equivalents at a 50% contact quota'
-    figure.savefig(output.with_suffix('.pdf'), metadata={'Title': title, 'Author': 'Antonio Clim',
+    figure.savefig(output.with_suffix('.pdf'), metadata={'Title': title, 
                                                         'Subject': 'Retrospective H7 aggregate comparison'})
     figure.savefig(output.with_suffix('.svg'), metadata={'Title': title, 'Creator': 'Matplotlib'})
-    figure.savefig(output.with_suffix('.png'), dpi=360, metadata={'Title': title, 'Author': 'Antonio Clim'})
+    figure.savefig(output.with_suffix('.png'), dpi=360, metadata={'Title': title})
     plt.close(figure)
 
 

@@ -15,7 +15,7 @@ Query share and anchored baseline capacity at a 50% contact quota. Each point is
 ## Figure S1
 
 Yield and contact composition across survey sources
-Each source has a separate 50% expected weighted quota. Panels A and B use source-exclusion choices for the primary sources and the all-primary training choice for the two shaded target sources. Negative yield differences are losses. Panel C shows that the identical ordered rules in Burkina Faso yield 15.54 cases per 100 expected weighted contacts against 20.71 for the lottery; their equality at this quota occurs within the manual block. The figure is plotted in Python from the accompanying result table and contains no confidence intervals.
+Panels A and B show the within-source 50% quota. Each primary source uses the coding chosen on the other sources. The two shaded secondary sources use the coding chosen on all primary sources. In panel C, the three ordered rules give 15.54 cases per 100 expected weighted contacts among the 162 eligible establishments in the original Burkina Faso cohort, against 20.71 for the lottery. At this quota all three cut-offs fall within the manual-planning block.
 
 ## Figure S2
 
@@ -31,3 +31,8 @@ Shares describe expected weighted contacts by original planning-technology state
 
 Technology querying and sector allocation at the 50% quota
 Panel (a) connects the prespecified nominal bands, not an estimated optimal frontier; stars show the nested-selected rules. Panel (b) uses the primary logistic model. Both India source results are averaged within country. The points are descriptive and have no confidence intervals.
+
+## Figure S5
+
+Optimal acquisition policies as the penalty on querying rises.
+At a 50% weighted contact quota, intervals show which of six policies maximises the anchored capacity equivalent less the penalty on the weighted query share under logistic scoring. The first row gives equal weight to all eleven reporting countries. Each subsequent row omits the named country from the mean while holding scores and allocations fixed. Adjacent policies tie at a boundary. B remains optimal beyond 16%.

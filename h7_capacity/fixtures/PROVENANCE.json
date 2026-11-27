@@ -1,0 +1,6 @@
+{
+  "file": "H7_capacity_policy_menu_q50_R6.csv",
+  "source": "Archived R6 H7 derived table, H7_capacity_policy_menu_q50.csv (identified by source_sha256).",
+  "source_sha256": "cd789796563fd4f15c051c01aff9041a45f57b4f62ac7d8d47bde9cd9c3b9dca",
+  "purpose": "Unchanged archived R6 derived table for explicit-schema adapter parity tests; no new empirical result"
+}

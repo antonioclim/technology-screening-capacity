@@ -41,3 +41,9 @@ python acquisition/independent/independent_h7.py --compare --production /absolut
 ```
 
 The separate procedure reuses the inherited raw reader, cohort constructor and logistic fitter. It implements allocation and capacity arithmetic separately. It does not independently rerun the inner models or the tree fits. Its full source has 224 independently regenerated logistic random repeats, not all 28,672 random allocations. It recalculates all saved random summaries and the country/equal-country accounting. Production and comparison outputs are private. Original H7 completed-run receipts remain in the private continuity archive and are not presented as new empirical evidence by this repository preparation.
+
+## Current inverse and penalty-interval checks
+
+The root `--mode diagnostics` command rebuilds the full-sample and country-omission penalty intervals and selector comparisons from supplied aggregate inputs. A separate verifier recomputes the finite affine envelopes and checks interval boundaries and membership. Add `--h7-run` with an authorised local H7 output directory to compare its aggregate tables and validation means. The root README gives the commands.
+
+The optional `acquisition/independent/check_empirical_inverse.py` reruns the full H7 fits. It compares the production plateau convention with strict rational inverses for both the rounded target passed to the calculation and the unrounded sum of products of the stored binary64 inputs. The aggregate comparison is supplied in `h7_capacity/diagnostics/inverse_on_empirical_targets.json`. Its scope and observed differences are recorded in `NUMERICAL_CONTRACT_CONTEXT.json`.

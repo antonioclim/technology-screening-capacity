@@ -1,0 +1,27 @@
+Exact finite-menu penalty regimes
+
+From the repository root, with Python 3.12 and the dependencies in requirements-phase2.txt:
+
+python h7_capacity/reproduce_phase_regimes.py --output ../phase_regimes_check
+
+The output directory must be new and outside the repository. This runs 24 allocation tests, the regime builder/verifier tests, retained synthetic checks, archived aggregate accounting, three complete builds and independent JSON/CSV/manifest verification. It compares the 24 q50 policy records across the two source schemas. No data download or model fitting occurs.
+
+Individual build:
+python h7_capacity/phase_regimes.py --input reported_results/H7/equal_country_policy_summaries.csv --schema h7-aggregate --menu acquisition6 --outdir ../regimes_six
+
+Independent verification:
+python h7_capacity/verify_phase_regimes.py --input reported_results/H7/equal_country_policy_summaries.csv --schema h7-aggregate --menu acquisition6 --result ../regimes_six/phase_regimes.json --csv ../regimes_six/phase_regimes.csv --manifest ../regimes_six/phase_regimes_manifest.json --out ../regimes_six/check.json
+
+Choose extended7 explicitly to add SectorFixed. h7-q50 accepts the retained q50 fixture and only acquisition6. These are explicit schemas, not column guesses. Whitespace around numeric cells, incomplete grids, duplicate keys, non-finite values and incompatible accounting identities are rejected.
+
+The score uses capacity in percentage points: U=A_pp-r_pct*s. Thus r_pct=1.554274884 denotes the descriptive fraction r=0.01554274884. It is not an observed price. Bounds and included flags describe r_pct>=0. To obtain r_pct>0, remove zero; positive_exists reports whether anything remains. A nonempty positive singleton is retained. Empty records omit endpoints. Null upper_exact in a nonempty record means positive infinity.
+
+Exact Fraction strings are authoritative; decimal strings display 40 significant digits. Source identity tolerance 5e-12 pp concerns independently rounded accounting columns only. Geometry uses no tolerance. The source parser preserves every relevant input string and row location. Raw/anchored theoretical ranking invariance requires the same offset for every policy, including B; it does not claim the independently rounded archived columns are algebraically identical.
+
+Weighted raw ratios are conditional same-case expenditure comparisons under common hypothetical unit costs and equal-country normalisation. Establishment-count ratios have mixed units and are only sensitivity measures. Negative raw ratios permit no nonnegative query cost; zero query share has no ratio.
+
+BUILT means files were produced. Independent PASS requires the source-based verifier. When --csv and --manifest are omitted, PASS covers JSON only. File hashes check consistency with supplied bytes, not historical authenticity or execution.
+
+The inherited independent_h7.py remains byte-identical to the baseline. Its output retains its historical inverse-tolerance label and limited synthetic scope; that label is not the revised candidate's local tolerance. The phase 2 receipt and the new targeted tests identify the current contract.
+
+RELEASE_STATE.json and CITATION.cff are historical baseline metadata. This candidate is unreleased. The old h7_capacity/reproduce.py remains the frozen R6 derivative entry point; the command above is the added extension workflow.

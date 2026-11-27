@@ -95,7 +95,7 @@ def main(inputs,output):
     stem=output/'Figure_S4'
     title='Technology acquisition and fixed sector allocations'
     creation_utc=datetime.now(timezone.utc)
-    fig.savefig(stem.with_suffix('.pdf'),metadata={'Title':title,'Author':'Antonio Clim','CreationDate':creation_utc})
+    fig.savefig(stem.with_suffix('.pdf'),metadata={'Title':title,'CreationDate':creation_utc})
     fig.savefig(stem.with_suffix('.svg'),metadata={'Title':title,'Creator':'Matplotlib','Date':creation_utc.isoformat()})
     fig.savefig(stem.with_suffix('.png'),dpi=180)
     plt.close(fig)

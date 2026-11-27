@@ -6,3 +6,4 @@ Figure_S1	H3 source-exclusion coarsening	inputs/transfer	Figure_S1
 Figure_S2	H3 original pooled yield curves	inputs/pooled	FIGURE_CAPACITY
 Figure_S3	H3 original pooled contact composition	inputs/pooled	FIGURE_LIST_COMPOSITION
 Figure_S4	H7 selective acquisition and sector-fixed allocation	inputs/acquisition	Figure_S4
+Figure_S5	Six-policy intervals under country deletion	../h7_capacity/diagnostics/input	Figure_S5

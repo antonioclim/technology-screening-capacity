@@ -10,3 +10,5 @@ pyparsing==3.3.2
 python-dateutil==3.0.0
 six==1.17.0
 pandas==2.2.3
+lxml==6.1.1
+PyMuPDF==1.26.6

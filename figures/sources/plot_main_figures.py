@@ -130,7 +130,7 @@ def run(baseline, out, inputs=None):
         for fmt in ['pdf','svg','png']:
             buf=BytesIO()
             md={'Creator':f'Matplotlib {matplotlib.__version__}'} if fmt!='png' else {'Software':f'Matplotlib {matplotlib.__version__}'}
-            if fmt=='pdf':md.update({'Author':'Antonio Clim','Title':name+' Paper E screening comparisons','CreationDate':creation_utc})
+            if fmt=='pdf':md.update({'Title':name+' Paper E screening comparisons','CreationDate':creation_utc})
             elif fmt=='svg':md['Date']=creation_utc.isoformat()
             fig.savefig(buf,format=fmt,dpi=220,metadata=md)
             b=buf.getvalue();atomic(out/(name+'.'+fmt),b);outputs[name+'.'+fmt]={'bytes':len(b),'sha256':sha256(b).hexdigest()}

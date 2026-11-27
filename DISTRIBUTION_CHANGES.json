@@ -1,0 +1,351 @@
+{
+  "distribution": "technology-screening-software",
+  "software_version": "1.2.0",
+  "source_software_payload_sha256": "009a9a74bd0889f5c5a7f1007521a1a2f02247f3007a3f68db6c0f847622f7b9",
+  "previous_reproducibility_distribution_sha256": "30313b60de3e5e65cb2b8dd62748e93e518be8cb101e86b786bb80dc76e00e87",
+  "scope": "Freeze software 1.2.0 for release by aligning current documentation, packaging metadata and active manifests. Scientific code, results, graphics, licences and historical provenance are preserved. Publication details can be associated externally without rebuilding these bytes.",
+  "historical_graphics_adaptation": "The following records retain the identities before and after the previous graphics metadata adaptations; current_sha256 identifies the present file at its descriptive path.",
+  "graphics_adaptation_records": [
+    {
+      "file": "REPRODUCIBILITY.md",
+      "before_sha256": null,
+      "reason": "New review documentation, complete dependency entry point or explicit metadata-only source/output identity overlay",
+      "after_graphics_adaptation_sha256": "5d5c0818cf744c9cf42584a6684335fbad26f873cd42dcbc88dbe055227aab87",
+      "current_sha256": "4c046251b5f80d14c283caa7e4e48945247e4cd7f0a2646329c0d9682015b1c3"
+    },
+    {
+      "file": "figures/complete_figure_set.py",
+      "before_sha256": "1508e36a460348f4810323b0bd43199949916b83a0e4e096f07c60f74e2a29db",
+      "reason": "Previously verified graphics code or dependency port; no numerical model change",
+      "after_graphics_adaptation_sha256": "1dcff1d2eedaeb7e5300608c3b5cb7bde9d6dac34d269c2225530f07997a96b8",
+      "current_sha256": "1dcff1d2eedaeb7e5300608c3b5cb7bde9d6dac34d269c2225530f07997a96b8"
+    },
+    {
+      "file": "figures/generate_all_figures.py",
+      "before_sha256": "1d45e0c1bac6d82615b5f107d4e39851fbe6f9a83abfeaf8e176210a12e1cefc",
+      "reason": "Previously verified graphics code or dependency port; no numerical model change",
+      "after_graphics_adaptation_sha256": "6561476e4fc7a32a56d455b8398dc23dada87413ea782e94a87391aa8fb9948f",
+      "current_sha256": "6561476e4fc7a32a56d455b8398dc23dada87413ea782e94a87391aa8fb9948f"
+    },
+    {
+      "file": "figures/native_odg/Figure_1.odg",
+      "before_sha256": "1d7600f4892adf04ba7ef02f927aed332419e0b54b61bea01065b80c43d01a92",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "625011bd4d52e1d4dbf6a6addff15b686a3322be125ae64fdc62f6a811b37c08",
+      "current_sha256": "625011bd4d52e1d4dbf6a6addff15b686a3322be125ae64fdc62f6a811b37c08"
+    },
+    {
+      "file": "figures/native_odg/Figure_2.odg",
+      "before_sha256": "4d86beee7c9f64f7fc34d4c87bf312fa2d99d6ce7a5e20b934bbcd77632cef95",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "750857f22f019e4e1f5c0745b68a256da9f8552fa1e2d75a5676c6c6c27c620f",
+      "current_sha256": "750857f22f019e4e1f5c0745b68a256da9f8552fa1e2d75a5676c6c6c27c620f"
+    },
+    {
+      "file": "figures/native_odg/Figure_3.odg",
+      "before_sha256": "b130a6f699867dbb4f93594eea23e93e45ca9dffe0348ca1382d69ce38dd3475",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "3ae828cde11a961687538fa4550d4646057992e9e9c5c2fbfde391534a901d01",
+      "current_sha256": "3ae828cde11a961687538fa4550d4646057992e9e9c5c2fbfde391534a901d01"
+    },
+    {
+      "file": "figures/native_odg/Figure_S1.odg",
+      "before_sha256": "3dc00606424191c3c1a00b36081d3015c9d464fe49fbd69d68fa970f0d84d0fe",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "8dd1a1ecfaafa97c5d04a2782b958cdd145978d58f1603517b66f5506310e81b",
+      "current_sha256": "8dd1a1ecfaafa97c5d04a2782b958cdd145978d58f1603517b66f5506310e81b"
+    },
+    {
+      "file": "figures/native_odg/Figure_S2.odg",
+      "before_sha256": "9054b460c5083b5cb209c9a272c702d834871ce44516829d28f9413842a19466",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "3da71f2b2e3e4c153f047c706236bc6a40a03bb32b3ddc0a824e20221100f15f",
+      "current_sha256": "3da71f2b2e3e4c153f047c706236bc6a40a03bb32b3ddc0a824e20221100f15f"
+    },
+    {
+      "file": "figures/native_odg/Figure_S3.odg",
+      "before_sha256": "a82c9b84bb38bf1dc62192d141a1e91c435494c609e9fa42d33ca32a9f18b242",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "11bced0ba6afdf6f1f3699c9a000fff3e5e98957beefc198b0b8df16ef05d99c",
+      "current_sha256": "11bced0ba6afdf6f1f3699c9a000fff3e5e98957beefc198b0b8df16ef05d99c"
+    },
+    {
+      "file": "figures/native_odg/Figure_S4.odg",
+      "before_sha256": "35e8901c61355be2d8c4782b7725d223a3604bfff144aed5d6263341dad35a23",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "9598fb320a3d08ace77ce6724a36ddb0788635dd66cadf8fc3273c6ba6adc2e7",
+      "current_sha256": "9598fb320a3d08ace77ce6724a36ddb0788635dd66cadf8fc3273c6ba6adc2e7"
+    },
+    {
+      "file": "figures/preview_png/Figure_3.png",
+      "before_sha256": "f109f61dc9950a8dd7181c0d8e5d93729717b88757871a73198709d456bfc290",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "86aa4ad48a1337439cb452227646db862012df3907f56ed8bcb98e4100a39ca6",
+      "current_sha256": "86aa4ad48a1337439cb452227646db862012df3907f56ed8bcb98e4100a39ca6"
+    },
+    {
+      "file": "figures/preview_png/Figure_S2.png",
+      "before_sha256": "6efb463a0b8b1b24b61fd4ddcc3104f3c8355c27dda165fe244f0e3bd358abdf",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "ed282a735b37b904fc3ed536ad7845100bb3b8be3ea6293d14e556c457b25758",
+      "current_sha256": "ed282a735b37b904fc3ed536ad7845100bb3b8be3ea6293d14e556c457b25758"
+    },
+    {
+      "file": "figures/preview_png/Figure_S3.png",
+      "before_sha256": "bf15e25857e3e615f919a5ec520c3157b5e81d95bfdaa8fbc45d3305a9b3036f",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "c30b8e2f5cbb4861bca0f8d4f7f969a9bec7390e54ed677ce96f293606afb639",
+      "current_sha256": "c30b8e2f5cbb4861bca0f8d4f7f969a9bec7390e54ed677ce96f293606afb639"
+    },
+    {
+      "file": "figures/requirements.txt",
+      "before_sha256": "1c36d8b009f877b44d1797855ac5470b2244930b6260f3a4e6045160f3a47145",
+      "reason": "Previously verified graphics code or dependency port; no numerical model change",
+      "after_graphics_adaptation_sha256": "d52b0f755bf5eabb490aa2355e49aa6152cd08c80723bd21bde6b986b3e95da7",
+      "current_sha256": "d52b0f755bf5eabb490aa2355e49aa6152cd08c80723bd21bde6b986b3e95da7"
+    },
+    {
+      "file": "figures/sanitise_figure_metadata.py",
+      "before_sha256": null,
+      "reason": "Previously verified graphics code or dependency port; no numerical model change",
+      "after_graphics_adaptation_sha256": "7a663bbc52e5bb31a3240c7fa958da8912798b872d9c238e559bf0630b657ba2",
+      "current_sha256": "7a663bbc52e5bb31a3240c7fa958da8912798b872d9c238e559bf0630b657ba2"
+    },
+    {
+      "file": "figures/sources/plot_acquisition.py",
+      "before_sha256": "cfe5d5d9abe64941573c9bee007a55e6e37e1431cd289ca9d18db2cc03b9b29f",
+      "reason": "Previously verified graphics code or dependency port; no numerical model change",
+      "after_graphics_adaptation_sha256": "0b58199ab517ec447d946888590eaeaecf77b23f4406ac7695ff9118e719f379",
+      "current_sha256": "0b58199ab517ec447d946888590eaeaecf77b23f4406ac7695ff9118e719f379"
+    },
+    {
+      "file": "figures/sources/plot_main_figures.py",
+      "before_sha256": "1fdc73847e87c5a712e7ab7ad0f7f54f41ee7faee4f5794e9f968050d915b48c",
+      "reason": "Previously verified graphics code or dependency port; no numerical model change",
+      "after_graphics_adaptation_sha256": "a5080632a5cd1929503d83129dd9c2b250a2ce0b1d82e416658e9e29cd05c3e1",
+      "current_sha256": "a5080632a5cd1929503d83129dd9c2b250a2ce0b1d82e416658e9e29cd05c3e1"
+    },
+    {
+      "file": "figures/sources/plot_pooled.py",
+      "before_sha256": "77eb835b5f6574b713c4c94831e62ef763dfae33787e3e36ad6e1f87c66648d2",
+      "reason": "Previously verified graphics code or dependency port; no numerical model change",
+      "after_graphics_adaptation_sha256": "2b0cfb8ee82c496b7e263dc21ae40385aa7c2e0f3744ff26a02f26eb48a11790",
+      "current_sha256": "2b0cfb8ee82c496b7e263dc21ae40385aa7c2e0f3744ff26a02f26eb48a11790"
+    },
+    {
+      "file": "figures/vector_pdf/Figure_1.pdf",
+      "before_sha256": "98c8043a5ae2410689630f7bec21fad87d7be0a83a151fc1755afa86793594a8",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "2c09e9ee62a18272d5930df37b6dd5af6ea88de0fd880b20e2b82e445ee64492",
+      "current_sha256": "2c09e9ee62a18272d5930df37b6dd5af6ea88de0fd880b20e2b82e445ee64492"
+    },
+    {
+      "file": "figures/vector_pdf/Figure_2.pdf",
+      "before_sha256": "e9966841de5ed977dff2cc260a9d189ce822843144e50a53182fd50ebd7df43d",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "29f7fef6e6ef06e1b87865a8d5a63bd4e7ae9ddde62c05f50d79b7c0723c285f",
+      "current_sha256": "29f7fef6e6ef06e1b87865a8d5a63bd4e7ae9ddde62c05f50d79b7c0723c285f"
+    },
+    {
+      "file": "figures/vector_pdf/Figure_3.pdf",
+      "before_sha256": "9b62b14dc16abec7f43b8142eb5735f93faf7fcda16c1a5606b29928b7ca43fe",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "8db06d25dbbe96bbbdc4aeb24e2ba734128e67866055ae48e1943d4f36fb7e5a",
+      "current_sha256": "8db06d25dbbe96bbbdc4aeb24e2ba734128e67866055ae48e1943d4f36fb7e5a"
+    },
+    {
+      "file": "figures/vector_pdf/Figure_S1.pdf",
+      "before_sha256": "43b7fb3716d7716dadba958d19d909a0b5be22229b358d8aa46da52150e85bb4",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "21920dd244ae80f2e1d14c04f9d27fafe5e53c8b28bb53f38eabc6977f72d261",
+      "current_sha256": "21920dd244ae80f2e1d14c04f9d27fafe5e53c8b28bb53f38eabc6977f72d261"
+    },
+    {
+      "file": "figures/vector_pdf/Figure_S2.pdf",
+      "before_sha256": "48f534d9535c90f2e50b81690f5438a635e79485845c748dcdd78e5f25d4333a",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "1bf115e2faff878c59a22d04c90af3b1dfdefafc6c9541bb3619eace294e95ff",
+      "current_sha256": "1bf115e2faff878c59a22d04c90af3b1dfdefafc6c9541bb3619eace294e95ff"
+    },
+    {
+      "file": "figures/vector_pdf/Figure_S3.pdf",
+      "before_sha256": "0d6f97c6e3c40af39e1b85f05c356b0c05fce7aacde446a723d48a47056e4a01",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "c26da9559e362ba267f1633a71865f8eae2076544a040e34668b0e57cbc04fc9",
+      "current_sha256": "c26da9559e362ba267f1633a71865f8eae2076544a040e34668b0e57cbc04fc9"
+    },
+    {
+      "file": "figures/vector_pdf/Figure_S4.pdf",
+      "before_sha256": "259e2675a7ddd1b3f913926a37deb64973f8749bc43500f3af4e80fbbca33b99",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "63eea784f236d0c1de186948bc8c9c37d84cc6d6edffa358e5b51eba9af4ca39",
+      "current_sha256": "63eea784f236d0c1de186948bc8c9c37d84cc6d6edffa358e5b51eba9af4ca39"
+    },
+    {
+      "file": "figures/vector_pdf/Figure_S5.pdf",
+      "before_sha256": "e9959ffe6e5cb64a4cf66ae18586bf94d31ac073cb6ba58d864ee4bca41a6abd",
+      "reason": "metadata-only graphic cleaning; preservation checked by verified metadata helper",
+      "after_graphics_adaptation_sha256": "ac2ee9dd61c83b8c19252b1f343b761d69886a20c01460fb4a4a2a1f3feb2e43",
+      "current_sha256": "ac2ee9dd61c83b8c19252b1f343b761d69886a20c01460fb4a4a2a1f3feb2e43"
+    },
+    {
+      "file": "h7_capacity/GRAPHICS_METADATA_OVERLAY.json",
+      "before_sha256": null,
+      "reason": "New review documentation, complete dependency entry point or explicit metadata-only source/output identity overlay",
+      "after_graphics_adaptation_sha256": "3d0a87a75f8f64fb052ec08b0c9c8cc156dfd684648915a111c8bf446485e96b",
+      "current_sha256": "a6c4ab2c4a792986f3404384cb68c70a7236d81543db9f25866a6f5ecb8032fb"
+    },
+    {
+      "file": "h7_capacity/build_h7_capacity.py",
+      "before_sha256": "c60a22162265f1e06060754a5ec6eb7a26f9430dbb9f6f02a3bf2af25bae7a7e",
+      "reason": "Previously verified graphics code or dependency port; no numerical model change",
+      "after_graphics_adaptation_sha256": "70dc1596428ca3216557c806a97e0942ace5bbd7ffb4e52492df026b98233d33",
+      "current_sha256": "70dc1596428ca3216557c806a97e0942ace5bbd7ffb4e52492df026b98233d33"
+    },
+    {
+      "file": "h7_capacity/reproduce.py",
+      "before_sha256": "3204e388433f0502187a08a503b7e1cb2497449cf92d1dc684e264137e8aee2d",
+      "reason": "Explicit graphics-only review overlay and post-verification cleaning, preserving original provenance and every numeric/CSV pin",
+      "after_graphics_adaptation_sha256": "d59085a3dcfe82c6de679bd2e9ad6997be9eb9cb9714505681ed736ac91df262",
+      "current_sha256": "345032514e6098d15fe098888e41dab9fedac1e8efef2a37736c8ae865ea2b92"
+    },
+    {
+      "file": "h7_capacity/svg_to_native_odg.py",
+      "before_sha256": "ab83eca6fae796510f4fee1e4a9a9594b3e8f2b462e936f5be33dc9bbb2eaf1c",
+      "reason": "Previously verified graphics code or dependency port; no numerical model change",
+      "after_graphics_adaptation_sha256": "b8fe1defdd2eba12af0ced2baa73a75325a08201701851cb02135b366c35fccb",
+      "current_sha256": "b8fe1defdd2eba12af0ced2baa73a75325a08201701851cb02135b366c35fccb"
+    },
+    {
+      "file": "requirements-reproducibility.txt",
+      "before_sha256": null,
+      "reason": "New review documentation, complete dependency entry point or explicit metadata-only source/output identity overlay",
+      "after_graphics_adaptation_sha256": "377d8954eb1d328997915d82af9b92f6d7b4b53bbb5da9462dc93ae4d0d56e34",
+      "current_sha256": "377d8954eb1d328997915d82af9b92f6d7b4b53bbb5da9462dc93ae4d0d56e34"
+    }
+  ],
+  "public_presentation_changes_excluding_this_note_and_active_manifests": [
+    {
+      "file": "CITATION.cff",
+      "previous_distribution_sha256": "a99c20538af233683ef4c28db7eba82ab66bb7f5bbc21a9bb9dd83122a84e9ef",
+      "current_sha256": "b336711d7e35f7fec8bd878ee5aade52418bd54c5d505789f282ecd680b427d4",
+      "presentation_or_reference_change_only": true
+    },
+    {
+      "file": "README.md",
+      "previous_distribution_sha256": "660813f5b4df94daa69ff3cdc4c279e3db8c4e873c3e108b048170fcde7aefeb",
+      "current_sha256": "cb094dbd91d0ff1df7b9fb922f25f6d3918f12dd3b317188209a6b2c4519a60d",
+      "presentation_or_reference_change_only": true
+    },
+    {
+      "file": "REPRODUCIBILITY.md",
+      "previous_distribution_sha256": "5d5c0818cf744c9cf42584a6684335fbad26f873cd42dcbc88dbe055227aab87",
+      "current_sha256": "0d0632aec4ce02ca4f1666421a5b5a34bc0c453dcdfe16be79704b19f8edd9b7",
+      "presentation_or_reference_change_only": true
+    },
+    {
+      "file": "h7_capacity/README.md",
+      "previous_distribution_sha256": "37e171ed8a3bfefb0f7996cd84ce66c86c7ddac35f197af3fb11dc6f0839ff67",
+      "current_sha256": "d267f42485ecb29096af8a7c753af55d885a2c8418acb1c87794a3bf4fe7c847",
+      "presentation_or_reference_change_only": true
+    },
+    {
+      "file": "h7_capacity/GRAPHICS_METADATA_OVERLAY.json",
+      "previous_distribution_sha256": "3d0a87a75f8f64fb052ec08b0c9c8cc156dfd684648915a111c8bf446485e96b",
+      "current_sha256": "a6c4ab2c4a792986f3404384cb68c70a7236d81543db9f25866a6f5ecb8032fb",
+      "presentation_or_reference_change_only": true
+    },
+    {
+      "file": "h7_capacity/reproduce.py",
+      "previous_distribution_sha256": "d59085a3dcfe82c6de679bd2e9ad6997be9eb9cb9714505681ed736ac91df262",
+      "current_sha256": "345032514e6098d15fe098888e41dab9fedac1e8efef2a37736c8ae865ea2b92",
+      "presentation_or_reference_change_only": true
+    },
+    {
+      "file": "reproduce.py",
+      "previous_distribution_sha256": "be7fb57d04b1ac0d0619f09dd1edb275666ae009cd8eafe79272371855f8491d",
+      "current_sha256": "1af5024d63c1e83558a99563e72d6e435578f1a31574e42dbe799e4ae7833fe1",
+      "presentation_or_reference_change_only": true
+    },
+    {
+      "file": "requirements-reproducibility.txt",
+      "previous_distribution_sha256": "377d8954eb1d328997915d82af9b92f6d7b4b53bbb5da9462dc93ae4d0d56e34",
+      "current_sha256": "377d8954eb1d328997915d82af9b92f6d7b4b53bbb5da9462dc93ae4d0d56e34",
+      "presentation_or_reference_change_only": true
+    }
+  ],
+  "active_manifests_regenerated": [
+    "SOURCE_INVENTORY.json",
+    "SHA256SUMS.txt"
+  ],
+  "historical_provenance_preserved": true,
+  "data_or_numerical_results_changed": false,
+  "new_public_release_or_doi_created": false,
+  "source_distribution_sha256": "ce29e9470e4f1f743f9594fe729dee74956db7b0a6b91c58964f11f5737dd122",
+  "final_preparation_input_sha256": "07152df5782d90207a9aa31b87103c819ea5be13d9892bdbe0abb7e32decfbdc",
+  "status_at_packaging": "prepared_for_release",
+  "historical_preparation_metadata_changes": [
+    {
+      "file": "README.md",
+      "before_sha256": "cb094dbd91d0ff1df7b9fb922f25f6d3918f12dd3b317188209a6b2c4519a60d",
+      "after_sha256": "693582f4adfc63fd210322ca51282c7ee2c15ffefd8db62a884328284c1f11d2"
+    },
+    {
+      "file": "CITATION.cff",
+      "before_sha256": "b336711d7e35f7fec8bd878ee5aade52418bd54c5d505789f282ecd680b427d4",
+      "after_sha256": "a6dfc5de84934d43eef04ccfba1419ce48b140865da04defcc2d64ecce19465d"
+    },
+    {
+      "file": "CHANGELOG.md",
+      "before_sha256": "51a53b0669d8a3a62fa1d2fe771e9490e97fef8452b63f0c1507f768913cbb73",
+      "after_sha256": "619ca4a71f42337dd498e7491a174b98b9d202c8714572389a8f0fbfc200e4c7"
+    },
+    {
+      "file": "RELEASE_STATE.json",
+      "before_sha256": "5b2901c9b80aa530142ef54cd597f49e76f7e7177741188a94e4996f2bc16744",
+      "after_sha256": "09002513b2e374f43926847bcc752d858ce5b47b14f6fa0d74f90000482245bf"
+    },
+    {
+      "file": "DEVELOPMENT_STATE.json",
+      "before_sha256": "b920d5ab58d932d16965157096dc3747c3be5f4a798fc3293f0b6df53ddb4970",
+      "after_sha256": "84ce206dd07f47c03e505fadd0ec155c96394817a5be648b1633c50b2d16d385"
+    },
+    {
+      "file": "REPRODUCIBILITY.md",
+      "before_sha256": "0d0632aec4ce02ca4f1666421a5b5a34bc0c453dcdfe16be79704b19f8edd9b7",
+      "after_sha256": "40d860017f895f53ab0023010f55d54510ea862df48a52d0dc5d47349d756004"
+    }
+  ],
+  "final_preparation_metadata_changes": [
+    {
+      "file": "README.md",
+      "before_sha256": "693582f4adfc63fd210322ca51282c7ee2c15ffefd8db62a884328284c1f11d2",
+      "after_sha256": "82869f382cff5592e2ca8268022ff2a8a55f481127eedc44449b0dc7c86a6306"
+    },
+    {
+      "file": "CITATION.cff",
+      "before_sha256": "a6dfc5de84934d43eef04ccfba1419ce48b140865da04defcc2d64ecce19465d",
+      "after_sha256": "e2d9837d5aa3ce21385975829ef90c797b46536f50f2e04355b0ae2d2cf83edf"
+    },
+    {
+      "file": "CHANGELOG.md",
+      "before_sha256": "619ca4a71f42337dd498e7491a174b98b9d202c8714572389a8f0fbfc200e4c7",
+      "after_sha256": "0fb9b9f1f67355e6e3ce3463350ce74cda4f631d4b1a654db00126dfeea1a1c4"
+    },
+    {
+      "file": "RELEASE_STATE.json",
+      "before_sha256": "09002513b2e374f43926847bcc752d858ce5b47b14f6fa0d74f90000482245bf",
+      "after_sha256": "46cb79b48eea93f87fa1ca1216c9276678bfe7a6a957604f8ebfc6a3a58f5adb"
+    },
+    {
+      "file": "DEVELOPMENT_STATE.json",
+      "before_sha256": "84ce206dd07f47c03e505fadd0ec155c96394817a5be648b1633c50b2d16d385",
+      "after_sha256": "1621f04f86b38ae32729e1220f880cc59bf736d38618e1b7ef85f181b808554c"
+    },
+    {
+      "file": "REPRODUCIBILITY.md",
+      "before_sha256": "40d860017f895f53ab0023010f55d54510ea862df48a52d0dc5d47349d756004",
+      "after_sha256": "4c046251b5f80d14c283caa7e4e48945247e4cd7f0a2646329c0d9682015b1c3"
+    }
+  ]
+}

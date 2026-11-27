@@ -12,12 +12,18 @@ The World Bank FAT dataset is acquired separately and is not relicensed. Its cit
 
 The [World Bank Microdata Library terms](https://microdata.worldbank.org/index.php/terms-of-use) provide for statistical and scientific research and reporting aggregated information. This does not grant permission to redistribute the supplied microdata, identify establishments or treat the underlying data as author-owned material.
 
+## Survey attribution
+
+Cirera, X., Comin, D., & Cruz, M. (2026). *Technology Sophistication Across Establishments, 2019–2023* (WLD_2019-2023_FAT_v01_M) [Data set]. World Bank Microdata Library. https://doi.org/10.48529/assd-3j65
+
+The Firm-level Adoption of Technology (FAT) Survey covers Bangladesh, Brazil, Burkina Faso, Cambodia, Chile, Croatia, Ethiopia, Georgia, Ghana, India, Kenya, Poland, Senegal, South Korea and Vietnam. The study records 15 August 2026 as the original download date from the World Bank Microdata Library. The analytical cohorts used here are documented in the README. [Survey catalogue](https://microdata.worldbank.org/catalog/8209).
+
+Cirera, X., Comin, D., & Cruz, M. (2026). Technology sophistication across establishments. *The Quarterly Journal of Economics, 141*(3), 2025–2085. https://doi.org/10.1093/qje/qjag018
+
 ## Repository provenance
 
-Version 1.1.0 preserves the existing flat repository layout. It adds the H7 capacity derivative and the seven native editable figure sources, canonical vector PDFs and associated documentation. The existing numerical analysis, protocols, aggregate inputs, root reproduction command and dependency files remain unchanged. `SOURCE_INVENTORY.json` records the per-file comparison with public v1.0.0; `SHA256SUMS.txt` records the file identities in this package. No baseline file is moved or deleted.
+The proposed 1.2.0 distribution adds the current numerical rules, regressions, aggregate diagnostics and Figure S5. The root `SHA256SUMS.txt` identifies its contents. All eight ODG drawings contain individually editable paths and text. The drawings have no live link to the statistical data. The DejaVu Sans fonts retain their licence notice. The tested figure builds and native exports used Linux.
 
-The public v1.0.0 baseline derives from the reviewed R1 repository preparation and the H9 scientific software baseline. Its immutable commit is `1ce158cb5c076de75257343ca5899c558849c518`. Public protocol projections and historical locks retain their original scope; see [protocol provenance](docs/PROTOCOL_PROJECTIONS.md). The H7 derivative provenance is recorded in `h7_capacity/INTEGRATION_PROVENANCE.json`. The additional native-figure provenance is recorded in `figures/NATIVE_FIGURE_PROVENANCE.json`.
+The published 1.1.0 baseline introduced the H7 capacity derivative, seven native editable drawings and their vector PDF references. The [historical metadata directory](provenance/v1.1.0/PUBLISHED_BASELINE.json) preserves its original inventory, citation, validation and pre-publication state. The new root metadata describe the 1.2.0 distribution. The historical H7 and drawing sources are identified in `h7_capacity/INTEGRATION_PROVENANCE.json` and `figures/NATIVE_FIGURE_PROVENANCE.json`. The archived public v1.0.0 baseline derives from the R1 repository and H9 scientific software and has immutable commit `1ce158cb5c076de75257343ca5899c558849c518`. The protocol projections and historical locks retain their original scope. See [protocol provenance](docs/PROTOCOL_PROJECTIONS.md).
 
-Matplotlib creator information and genuine export metadata are retained. The seven ODG files contain individually editable native paths and text. They are drawings, not charts linked to live data. The DejaVu Sans font files carry their own retained licence. Scientific plotting and native edit/save/reopen checks do not amount to a manual graphical-interface test on every platform.
-
-The previous version DOI [10.5281/zenodo.24000396](https://doi.org/10.5281/zenodo.24000396) identifies v1.0.0 only. Version 1.1.0 uses DOI [10.5281/zenodo.24186153](https://doi.org/10.5281/zenodo.24186153). The author confirmed that this DOI was reserved in a saved Zenodo draft on 13 November 2026; `RELEASE_STATE.json` records the publication status at packaging. No actual release date is asserted in this package. The component licence grants above remain unchanged; the additions do not relicense FAT microdata or source-controlled data.
+Version 1.1.0, published on 13 November 2026, has DOI [10.5281/zenodo.24186153](https://doi.org/10.5281/zenodo.24186153). The previous v1.0.0 DOI is [10.5281/zenodo.24000396](https://doi.org/10.5281/zenodo.24000396). At packaging, the proposed 1.2.0 distribution had no assigned version DOI.

@@ -1,4 +1,4 @@
-"""Reproduce Paper E calculations from lawful external inputs or supplied figure CSVs.
+"""Reproduce firm-screening calculations from lawful external inputs or supplied figure CSVs.
 
 No data download, publication, external service or repository automation is used.
 Outputs from empirical modes are private analytical results and must remain outside
@@ -21,10 +21,14 @@ EMPIRICAL={'pooled','transfer','conditional','followup','acquisition','all'}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--mode',choices=['synthetic','figures','pooled','transfer','conditional','followup','acquisition','prepare','all'],required=True)
+    p.add_argument('--mode',choices=['synthetic','figures','diagnostics','pooled','transfer','conditional','followup','acquisition','prepare','all'],required=True)
     p.add_argument('--microdata',type=Path)
+    p.add_argument('--native-export',action='store_true',help='Also open and export all eight editable Draw files with LibreOffice (figures or all)')
+    p.add_argument('--h7-run',type=Path,help='Check diagnostics against a separately generated local H7 output directory in diagnostics mode')
     p.add_argument('--output',type=Path,required=True)
     a=p.parse_args();out=a.output.resolve()
+    if a.native_export and a.mode not in {'figures','all'}: p.error('--native-export is available in figures and all modes')
+    if a.h7_run and a.mode!='diagnostics': p.error('--h7-run is available in diagnostics mode; all uses its own H7 output')
     if out.exists():p.error('--output must be a new directory')
     if out==ROOT or ROOT in out.parents:p.error('--output must be outside the software payload')
     if a.mode in EMPIRICAL|{'prepare'}:
@@ -55,7 +59,7 @@ def main():
     try:
         save()
         if a.mode in {'synthetic','all'}:
-            for label,folder,pattern in [('legacy_transfer','legacy/transfer/engine','test_holdout_engine.py'),('legacy_raw_pooled','legacy','test_raw_pooled.py'),('conditional','conditional/software','test_pilot_primitives.py'),('followup','followup/software','test_h5_followup.py'),('acquisition','acquisition/software','test_h7_primitives.py')]:
+            for label,folder,pattern in [('legacy_transfer','legacy/transfer/engine','test_holdout_engine.py'),('legacy_raw_pooled','legacy','test_raw_pooled.py'),('conditional','conditional/software','test_*.py'),('followup','followup/software','test_*.py'),('acquisition','acquisition/software','test*.py'),('policy_regimes','h7_capacity/tests','test_*.py')]:
                 call('synthetic_'+label,['-m','unittest','discover','-s',ROOT/folder,'-p',pattern,'-v'])
         if a.mode in {'pooled','all'}:
             call('pooled',[ROOT/'legacy/run_raw_pooled.py','--microdata',raw,'--frozen-module',ROOT/'legacy/transfer/extractor/vendor/upstream/run_e4_frozen_analysis_v1.0.2.py','--protocol',ROOT/'legacy/transfer/protocol/H1_PROTOCOL.json','--deletion-core',ROOT/'legacy/rebuild_x10_bounds.py','--output',out/'pooled'])
@@ -76,10 +80,19 @@ def main():
             if a.mode!='prepare':call('followup_accounting',[f/'software/verify_h5_accounting.py','--results',out/'followup','--receipt',out/'FOLLOWUP_ACCOUNTING_QA.json'])
         if a.mode in {'acquisition','all'}:
             call('acquisition',[ROOT/'acquisition/software/run_h7.py','--microdata',raw,'--output',out/'acquisition'])
+        if a.mode in {'diagnostics','all'}:
+            args=[ROOT/'h7_capacity/diagnostics/reproduce_diagnostics.py','--output',out/'diagnostics']
+            local_run = out/'acquisition' if a.mode=='all' else a.h7_run
+            if local_run is not None:
+                args.extend(['--h7-run',local_run.resolve()])
+            call('diagnostics',args)
         if a.mode in {'figures','all'}:
-            call('figures',[ROOT/'figures/generate_all_figures.py','--output',out/'figures'])
+            args=[ROOT/'figures/generate_all_figures.py','--output',out/'figures']
+            if a.native_export:
+                args.append('--native-export')
+            call('figures',args)
         receipt.update(status='PASS',completed_utc=datetime.now(timezone.utc).isoformat(),empirical_reproduction=a.mode in EMPIRICAL,
-                       scope={'synthetic':'Software fixtures only; no empirical data read','figures':'Reported aggregate CSV-to-figure reproduction only','prepare':'Input identity and cohort preparation only; no new fitted scores','all':'All canonical empirical engines, declared synthetic suites and figure generation'}.get(a.mode,'Native execution of the selected empirical engine and its available accounting checks'))
+                       scope={'synthetic':'Software fixtures only; no empirical data read','figures':'All eight figures from the archived reporting tables; consult figures/FIGURE_REPLAY_QA.json for per-format origins','diagnostics':'Aggregate menu, country-deletion and selector reproduction; optional checks against external H7 outputs','prepare':'Input identity and cohort preparation only; no new fitted scores','all':'All canonical empirical engines, declared synthetic suites, observed-run diagnostics and eight-figure reconstruction'}.get(a.mode,'Native execution of the selected empirical engine and its available accounting checks'))
         if a.mode in EMPIRICAL|{'prepare'}:receipt['input_zip_sha256']=RAW_SHA
         save();print(json.dumps({'status':receipt['status'],'mode':a.mode,'empirical_reproduction':receipt['empirical_reproduction']}))
     except Exception as e:

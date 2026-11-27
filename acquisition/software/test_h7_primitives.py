@@ -1,5 +1,6 @@
 """Meaningful synthetic checks of H7 allocation and inversion contracts."""
 import math
+from fractions import Fraction
 import unittest
 import numpy as np
 
@@ -17,7 +18,9 @@ class AcquisitionTests(unittest.TestCase):
 
     def test_exact_tie_and_weighted_quota(self):
         p = allocate(self.b, self.w, .4)
-        np.testing.assert_array_equal(p, [1., .6, .6, 0., 0.])
+        # Use the supplied binary64 quota, not a decimal rounded to one digit.
+        marginal = float((10 * Fraction(.4) - 1) / 5)
+        np.testing.assert_array_equal(p, [1., marginal, marginal, 0., 0.])
         self.assertEqual(math.fsum(self.w*p), 4.)
 
     def test_allocate_endpoints_and_invalid_inputs(self):

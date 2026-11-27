@@ -10,6 +10,7 @@ import warnings
 from dataclasses import dataclass
 
 import numpy as np
+from acquisition_primitives import allocate
 import pandas as pd
 from sklearn.compose import ColumnTransformer
 from sklearn.base import BaseEstimator, TransformerMixin
@@ -44,32 +45,8 @@ class FixedNumericEncoder(TransformerMixin,BaseEstimator):
 
 
 def expected_contact_probabilities(scores, weights, quota):
-    """Highest scores first; one common chance throughout a marginal tie."""
-    scores=np.asarray(scores,dtype=float)
-    weights=np.asarray(weights,dtype=float)
-    if scores.ndim!=1 or weights.shape!=scores.shape or not len(scores):
-        raise ValueError('Scores and weights require nonempty matching vectors')
-    if not np.isfinite(scores).all() or not np.isfinite(weights).all() or np.any(weights<=0):
-        raise ValueError('Finite scores and strictly positive finite weights required')
-    if not math.isfinite(quota) or not 0<=quota<=1:
-        raise ValueError('Quota must be in [0,1]')
-    order=np.argsort(-scores,kind='stable')
-    ordered=scores[order]
-    starts=np.r_[0,np.flatnonzero(ordered[1:]!=ordered[:-1])+1]
-    stops=np.r_[starts[1:],len(scores)]
-    result=np.zeros(len(scores),dtype=float)
-    remaining=quota*math.fsum(weights)
-    for start,stop in zip(starts,stops):
-        indices=order[start:stop]
-        mass=math.fsum(weights[indices])
-        probability=min(1.,max(0.,remaining/mass))
-        result[indices]=probability
-        remaining-=probability*mass
-    observed=math.fsum(weights*result)
-    target=quota*math.fsum(weights)
-    if abs(observed-target)>1e-8:
-        raise ArithmeticError('Expected quota accounting failed')
-    return result
+    """Allocate the weighted quota over exact score ties."""
+    return allocate(scores, weights, quota)
 
 
 def score_contacts(events, weights, probabilities):

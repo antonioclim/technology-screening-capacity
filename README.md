@@ -1,69 +1,56 @@
-# Technology measurement under fixed screening capacity
+# Technology screening and capacity analysis software
 
-Analysis software accompanying **Which Firms Make the List? Technology Measurement under Fixed Screening Capacity**, by Antonio Clim.
+Analysis software for *Technology Measurement and the Limits of Capacity Substitution in Firm Screening*, by Antonio Clim. This distribution is software version 1.2.0, prepared for release on 27 November 2026. The [published predecessor](https://doi.org/10.5281/zenodo.24186153) is version 1.1.0; its DOI identifies that earlier version. The [release record](RELEASE_STATE.json) describes this archive at packaging. The [version release page](https://github.com/antonioclim/technology-screening-capacity/releases/tag/v1.2.0) carries the corresponding publication information.
 
-**Version 1.1.0** adds the separate capacity-derivative command and all seven native editable figures while preserving the existing flat analysis layout. Its software DOI is [10.5281/zenodo.24186153](https://doi.org/10.5281/zenodo.24186153). See [CHANGELOG.md](CHANGELOG.md) for the changes and [RELEASE_STATE.json](RELEASE_STATE.json) for the recorded DOI reservation and publication status at packaging.
+Start with [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the complete dependency entry point and commands. The numerical conventions are documented in [NUMERICAL_CONTRACT_CONTEXT.json](NUMERICAL_CONTRACT_CONTEXT.json). The H8 capacity-and-composition and H9 country-context packages are separate supplements and are not included in this software tree.
 
-This repository contains the screening calculations, protocols, reported aggregate results and Python plotting applications. The manuscript and submission documents are distributed separately.
+## Reproduction
 
-## Start here
-
-| Task | Entry point | Input |
-|---|---|---|
-| Run the five synthetic test suites | `reproduce.py --mode synthetic` | Supplied fixtures |
-| Regenerate the six original figures | `reproduce.py --mode figures` | Eight supplied aggregate CSV files |
-| Build Table 5 and Figure 3 | `h7_capacity/reproduce.py --output PATH` | Supplied pinned H7 aggregates |
-| Prepare the analytical cohorts | `reproduce.py --mode prepare` | Original FAT ZIP, obtained separately |
-| Rerun an empirical analysis | `pooled`, `transfer`, `conditional`, `followup` or `acquisition` mode | Original FAT ZIP |
-| Run the combined workflow | `reproduce.py --mode all` | Original FAT ZIP and supplied figure CSV files |
-
-See the [figure gallery](figures/README.md), [data boundary](DATA_BOUNDARY_EN.md), [independent checks](INDEPENDENT_CHECKS_EN.md), [local validation](docs/VALIDATION.md) and [licences and provenance](RIGHTS_AND_PROVENANCE_EN.md).
-
-## Environment and commands
-
-The documented environment is Python 3.12.14 on Linux. Install the pinned packages from the repository root:
+Create an environment with Python 3.12. The complete lock below covers the empirical engines, diagnostic tables, eight figures and the separate historical verifier. The tested operating system was Linux.
 
 ```sh
-python -m pip install -r requirements.txt
-python -B reproduce.py --mode synthetic --output /absolute/new_synthetic
-python -B reproduce.py --mode figures --output /absolute/new_figures
-```
-
-For the additional capacity derivative, install its complete 19-package lock in the same dedicated Python 3.12 environment, then run its separate entry point:
-
-```sh
-python -m pip install -r h7_capacity/requirements-complete-linux-py312.txt
+python3.12 -m venv ../screening-env
+. ../screening-env/bin/activate
+python -m pip install -r requirements-reproducibility.txt
 python -m pip check
-python -B h7_capacity/reproduce.py --output /absolute/new_capacity
+python -B reproduce.py --mode synthetic --output ../new_synthetic
+python -B reproduce.py --mode diagnostics --output ../new_diagnostics
+python -B reproduce.py --mode figures --output ../new_figures
+python -B h7_capacity/reproduce.py --output ../new_historical_capacity
 ```
 
-This command locates the flat repository automatically. It checks the archived aggregates and independent synthetic primitives, then generates Table 5, Figure 3 in PNG/SVG/PDF/ODG and numerical reports. It performs no new model fits and accesses no microdata. The original `reproduce.py --mode all` remains unchanged and does not call this additional command.
+The synthetic suites include capacity inversion, exact score-block endpoints, six- and seven-policy menu regimes, independent verification and the original screening tests. Diagnostics regenerate seven reference CSVs covering menu intervals, country omissions and selection of the query band from the supplied aggregates. Figures mode produces eight PNG, PDF, SVG and ODG files per format. See the [gallery](figures/README.md) for the source of each output. Install LibreOffice Draw and Poppler for fresh native S5 exports. Add `--native-export` to figures or all mode to export each editable drawing to an additional PDF. All outputs must be written to new directories outside the software tree.
 
-Every output directory must be new and outside the repository. The absolute paths above are examples: replace them with paths for your machine. Native Windows execution has not been tested.
+## Empirical reproduction
 
-For empirical work, obtain `WLD_2019-2023_FAT_v01_M_CSV.zip` through the [World Bank Microdata Library](https://microdata.worldbank.org/catalog/8209). Then run:
+Obtain `WLD_2019-2023_FAT_v01_M_CSV.zip` under the terms of the [World Bank Microdata Library](https://microdata.worldbank.org/catalog/8209). Replace the input path below with the local file.
 
 ```sh
-python -B reproduce.py --mode prepare --microdata /absolute/WLD_2019-2023_FAT_v01_M_CSV.zip --output /absolute/new_preparation
-python -B reproduce.py --mode acquisition --microdata /absolute/WLD_2019-2023_FAT_v01_M_CSV.zip --output /absolute/new_acquisition
-python -B reproduce.py --mode all --microdata /absolute/WLD_2019-2023_FAT_v01_M_CSV.zip --output /absolute/new_complete_run
+python -B reproduce.py --mode prepare --microdata /path/to/FAT.zip --output ../new_cohorts
+python -B reproduce.py --mode acquisition --microdata /path/to/FAT.zip --output ../new_acquisition
+python -B reproduce.py --mode diagnostics --h7-run ../new_acquisition/acquisition --output ../new_checked_diagnostics
+python -B reproduce.py --mode all --microdata /path/to/FAT.zip --output ../new_full_run
 ```
 
-The other empirical modes select one analysis rather than the combined workflow. Each command records subprocesses, exit codes and local logs. A failed stage leaves a failure receipt. The `all` workflow regenerates figures from the supplied reference CSV files; it does not automatically substitute newly fitted results into the figure inputs. Compare new analytical outputs with the archived tables before using them to make figures.
+The individual empirical modes are `pooled`, `transfer`, `conditional`, `followup` and `acquisition`. The combined command runs the empirical engines, tests, aggregate diagnostics and eight-figure build. Its diagnostics also verify the locally generated H7 outputs. The figures and aggregate-only diagnostics use the archived reporting tables. In H4, 19 of 7,800 country contrasts that were within 3.91 × 10⁻¹⁴ of zero became exactly zero after the numerical corrections, changing 18 sign-count cells in nine primary summary rows. Use the new empirical output for these counts. The frozen reporting tables retain their original values to support historical reconstruction. Empirical logs and detailed outputs belong in the private output directory.
 
-The seven editable ODG drawings and canonical vector PDFs are supplied in `figures/native_odg/` and `figures/vector_pdf/`. The [figure gallery](figures/README.md) provides all seven previews and sources, the separate Figure 3 reproduction command and font/editing guidance. ODG objects are editable but are not linked to live chart data.
+To independently test the treatment of targets at case-free plateaus against two strict rational inverses, execute the optional analysis below. It fits the H7 models again using the authorised input. The result is an aggregate report that can be compared with `h7_capacity/diagnostics/inverse_on_empirical_targets.json`.
 
-No analysis command downloads data, contacts an external service or publishes results. Generated detailed analytical outputs belong outside the repository. GitHub Actions are not used.
+```sh
+python -B acquisition/independent/check_empirical_inverse.py --repo . --microdata /path/to/FAT.zip --output ../new_inverse_check.json
+```
+
+The separate historical command `h7_capacity/reproduce.py` uses the repository's original reporting tables and an immutable pair of original software files in `h7_capacity/historical_support`. It verifies the historical aggregate derivative and its synthetic comparator. The current tests and empirical engines use the corrected numerical rules.
 
 ## Data and analytical comparisons
 
-The source dataset is *Technology Sophistication Across Establishments 2019–2023*, release `WLD_2019-2023_FAT_v01_M`, DOI [10.48529/assd-3j65](https://doi.org/10.48529/assd-3j65). The required ZIP has SHA-256:
+The source dataset is *Technology Sophistication Across Establishments 2019–2023*, release `WLD_2019-2023_FAT_v01_M`, DOI [10.48529/assd-3j65](https://doi.org/10.48529/assd-3j65). See the [survey and journal citations](RIGHTS_AND_PROVENANCE_EN.md#survey-attribution) for the producers, survey coverage and original download date. The required ZIP has SHA-256:
 
 ```text
 6d77d3ffb9dcef2ca4534e1c438ddd2e0b357eb852e6c5b48aa5fa6c3cbe2f0e
 ```
 
-This is the dataset DOI, not a DOI for this software. The reader checks the input identity before empirical execution. The current raw-data routes do not require the four private historical X04/X06/X07/X10 exports.
+The reader checks the input identity before empirical execution. The current raw-data routes do not require the four private historical X04/X06/X07/X10 exports.
 
 The primary conditional comparison uses 13,996 establishments in 12 sources across 11 countries. A case has sales per worker at or below the source-specific weighted twentieth percentile, anchored before adoption matching. B contains sector, start year, multi-establishment status and foreign ownership. Country exclusion removes both India sources together. Training weights balance countries and the India sources, then sum to the training sample size. Numeric transformations are fitted on training data only. Score ties receive fractional contact probabilities that fill each source's expected weighted quota.
 
@@ -71,25 +58,19 @@ At the 50% source quota, adding most-used planning technology to the fixed logis
 
 The original pooled comparison uses 14,412 establishments and a single pooled quota. The matched planning–administration comparison uses 13,617 establishments. These populations and allocation contracts must be interpreted separately. The finance objective is reported unmet borrowing for production expansion over the previous three years.
 
-## Repository map
+## Components and licences
 
-| Directory | Contents |
+| Component | Purpose |
 |---|---|
-| `legacy/` | Original pooled coarsening, deletion and coding-transfer calculations |
-| `conditional/` | Fixed-logistic conditional screening evaluation |
-| `followup/` | Same-firm function comparison and fixed-tree follow-up |
-| `acquisition/` | Sector-fixed allocation, selective querying and capacity diagnostics |
-| `reported_results/` | Reported country or equal-country aggregate tables |
-| `figures/` | Seven-figure gallery, native ODG/vector PDF/SVG/PNG sources, eight original CSV inputs and plotting source |
-| `h7_capacity/` | Additional capacity tables, Figure 3 and aggregate/synthetic numerical checks |
-| `docs/` | Protocol projection and repository documentation |
+| `legacy/` | Pooled coarsening, deletion and coding transfer |
+| `conditional/` and `followup/` | Conditional logistic screening, same-establishment function comparison and tree sensitivity |
+| `acquisition/` | Sector-fixed allocation, selective measurement and capacity equivalents |
+| `h7_capacity/` | Published historical aggregate verification and current scientific diagnostics |
+| `reported_results/` and `figures/` | Supplied aggregate tables, editable drawings, previews and plotting scripts |
+| `docs/` | Protocol provenance and historical validation |
 
-The public protocol copies retain the scientific specifications. Administrative publication text has been separated from those specifications; [protocol provenance](docs/PROTOCOL_PROJECTIONS.md) records the resulting identity changes. Historical locks remain historical evidence and are not reassigned to this repository revision.
+The [component licence map](LICENSES.md) identifies the author-owned MIT code, CC BY 4.0 documentation/figures and third-party terms. The underlying survey data have separate access conditions. The root [citation metadata](CITATION.cff) and [file checksums](SHA256SUMS.txt) identify this 1.2.0 distribution. From a clean extraction, run `python -B verify_files.py` to check every file and reject extra entries. The original [1.1.0 metadata](provenance/v1.1.0/PUBLISHED_BASELINE.json) describe the historical archive.
 
-## What each workflow establishes
+## Validation and release provenance
 
-Synthetic tests check software behaviour on fixtures. Figure generation reconstructs plots from reported tables. Empirical reproduction requires the separately obtained original data. Independent calculations use the same dataset and do not constitute external validation. The retrospective design, sample selection and source-relative outcome limit transferability.
-
-## Citation and rights
-
-Cite version **1.1.0** using DOI [10.5281/zenodo.24186153](https://doi.org/10.5281/zenodo.24186153) and the metadata in [CITATION.cff](CITATION.cff). The DOI was reserved when this archive was prepared; [RELEASE_STATE.json](RELEASE_STATE.json) records that packaging-time status. The previous immutable version **1.0.0** has DOI [10.5281/zenodo.24000396](https://doi.org/10.5281/zenodo.24000396), which identifies only that earlier version. Validation dates and scope are recorded in [RELEASE_VALIDATION.json](RELEASE_VALIDATION.json). Original code by Antonio Clim is licensed under MIT; his original documentation and figures are licensed under CC BY 4.0. See the [component licence map](LICENSES.md) and [rights and provenance](RIGHTS_AND_PROVENANCE_EN.md) for inherited notices, aggregate outputs and data-source conditions. World Bank FAT data are not relicensed.
+`RELEASE_VALIDATION.json`, `NUMERICAL_CONTRACT_CONTEXT.json` and `provenance/v1.1.0/` retain historical evidence from the underlying scientific validation and earlier publication. Their historical labels and dates identify those records. The final preparation of this archive changed current documentation and release metadata only; it did not rerun the empirical analysis or native figure export. `DISTRIBUTION_CHANGES.json` identifies the source distribution and the preparation changes. A DOI assigned to this exact version can be associated with the unchanged archive in the Zenodo record and the GitHub release description. The archive need not be rebuilt merely to insert that DOI into its own files. Cite the version DOI shown by the corresponding software record when available.

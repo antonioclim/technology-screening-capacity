@@ -1,0 +1,89 @@
+family,quota,outer_country,nested_choice,frozen_choice,choice_changed,heldout_Full_minus_Selected,exceeds_inner_tolerance
+logistic,0.2,Bangladesh,0.5,1,True,4.398184246220563,True
+logistic,0.2,Brazil,0.5,1,True,0.12947878385363,False
+logistic,0.2,Croatia,0.5,1,True,-0.59430157665981,False
+logistic,0.2,Ethiopia,0.5,1,True,-0.978711560583744,False
+logistic,0.2,Georgia,1,1,False,0.0,False
+logistic,0.2,Ghana,0.5,1,True,1.259372848451345,True
+logistic,0.2,India,0.5,1,True,2.302858412040324,True
+logistic,0.2,Kenya,0.5,1,True,1.915634827137985,True
+logistic,0.2,Republic of Korea,1,1,False,0.0,False
+logistic,0.2,Senegal,1,1,False,0.0,False
+logistic,0.2,Viet Nam,0.5,1,True,-0.913541087422235,False
+logistic,0.35,Bangladesh,0.5,1,True,3.369573008726772,True
+logistic,0.35,Brazil,0.5,1,True,3.328618183460347,True
+logistic,0.35,Croatia,1,1,False,0.0,False
+logistic,0.35,Ethiopia,1,1,False,0.0,False
+logistic,0.35,Georgia,1,1,False,0.0,False
+logistic,0.35,Ghana,1,1,False,0.0,False
+logistic,0.35,India,0.5,1,True,1.619520247530108,True
+logistic,0.35,Kenya,1,1,False,0.0,False
+logistic,0.35,Republic of Korea,1,1,False,0.0,False
+logistic,0.35,Senegal,1,1,False,0.0,False
+logistic,0.35,Viet Nam,0.5,1,True,0.517017656339155,True
+logistic,0.5,Bangladesh,0.25,1,True,3.143288522752586,True
+logistic,0.5,Brazil,0.5,0.25,True,4.62225166473941,True
+logistic,0.5,Croatia,1,1,False,0.0,False
+logistic,0.5,Ethiopia,1,1,False,0.0,False
+logistic,0.5,Georgia,1,1,False,0.0,False
+logistic,0.5,Ghana,1,1,False,0.0,False
+logistic,0.5,India,1,1,False,0.0,False
+logistic,0.5,Kenya,0.5,1,True,0.007499202469767,False
+logistic,0.5,Republic of Korea,1,1,False,0.0,False
+logistic,0.5,Senegal,1,1,False,0.0,False
+logistic,0.5,Viet Nam,1,1,False,0.0,False
+logistic,0.75,Bangladesh,0.1,0.1,False,2.228172598635063,True
+logistic,0.75,Brazil,0.1,0.1,False,2.06156181540689,True
+logistic,0.75,Croatia,1,0.25,True,0.0,False
+logistic,0.75,Ethiopia,0.1,0.25,True,1.388066722994506,True
+logistic,0.75,Georgia,0.5,0.25,True,0.318125786712204,True
+logistic,0.75,Ghana,0.25,0.25,False,-0.55941288481383,False
+logistic,0.75,India,0.25,0.25,False,-0.525279174245368,False
+logistic,0.75,Kenya,0.25,0.25,False,0.53682109732533,True
+logistic,0.75,Republic of Korea,0.25,0.25,False,0.92316886265853,True
+logistic,0.75,Senegal,0.25,0.25,False,0.19802866793672,False
+logistic,0.75,Viet Nam,0.25,0.25,False,-0.461525221414149,False
+tree,0.2,Bangladesh,0,0.1,True,6.54828013694833,True
+tree,0.2,Brazil,0,0,False,21.86350623789874,True
+tree,0.2,Croatia,0.1,0.1,False,0.764666089744286,True
+tree,0.2,Ethiopia,0.1,0.1,False,2.106645820768505,True
+tree,0.2,Georgia,0.1,0.5,True,-1.495002978058639,False
+tree,0.2,Ghana,0.5,0.5,False,-1.472422264318376,False
+tree,0.2,India,0.1,0.5,True,-3.792975987162846,False
+tree,0.2,Kenya,0,0.1,True,3.187682050216686,True
+tree,0.2,Republic of Korea,0.1,0.1,False,-0.257410780802425,False
+tree,0.2,Senegal,0.1,0.5,True,-5.975117842884763,False
+tree,0.2,Viet Nam,0.5,0.5,False,-2.170708766669296,False
+tree,0.35,Bangladesh,0.1,0.1,False,0.0,False
+tree,0.35,Brazil,0,0.1,True,10.827335857586498,True
+tree,0.35,Croatia,0.25,0.1,True,-0.026598854222069,False
+tree,0.35,Ethiopia,0.1,0.1,False,2.056654131686152,True
+tree,0.35,Georgia,0.1,0.1,False,-0.141873425122153,False
+tree,0.35,Ghana,1,0.1,True,0.0,False
+tree,0.35,India,0.1,0.1,False,1.000785058019112,True
+tree,0.35,Kenya,0.1,0.1,False,-0.2543831804185,False
+tree,0.35,Republic of Korea,0.1,0.1,False,-0.14312727645934,False
+tree,0.35,Senegal,0.1,0.25,True,-4.348675331084874,False
+tree,0.35,Viet Nam,0.25,0.25,False,-2.576456258857174,False
+tree,0.5,Bangladesh,0.25,0.1,True,0.0,False
+tree,0.5,Brazil,0,0.1,True,5.775984540931637,True
+tree,0.5,Croatia,0.5,0.1,True,-0.343104831808614,False
+tree,0.5,Ethiopia,0.1,0.1,False,3.085816798993156,True
+tree,0.5,Georgia,0.1,0.1,False,0.399047261792453,True
+tree,0.5,Ghana,0.5,0.1,True,0.32738616589845,True
+tree,0.5,India,0.5,0.1,True,0.892337424276299,True
+tree,0.5,Kenya,0.1,0.1,False,1.05271483466448,True
+tree,0.5,Republic of Korea,0.1,0.1,False,-0.097413874722125,False
+tree,0.5,Senegal,0.1,1,True,-3.698098326364915,False
+tree,0.5,Viet Nam,1,0.5,True,0.0,False
+tree,0.75,Bangladesh,0.25,0,True,0.0,False
+tree,0.75,Brazil,0,0.1,True,2.001776405953765,True
+tree,0.75,Croatia,0.5,0.1,True,-0.142501294301038,False
+tree,0.75,Ethiopia,0,0,False,3.759165096909104,True
+tree,0.75,Georgia,0.1,0.1,False,-2.258112442055055,False
+tree,0.75,Ghana,0.25,0.1,True,0.222422958573187,False
+tree,0.75,India,0.1,0.1,False,-0.357456106274355,False
+tree,0.75,Kenya,0.1,0.1,False,0.678122258539108,True
+tree,0.75,Republic of Korea,0.1,0.1,False,0.216945247290767,False
+tree,0.75,Senegal,0.1,0.1,False,-0.94541155628914,False
+tree,0.75,Viet Nam,0.5,0.1,True,-0.193288847620021,False

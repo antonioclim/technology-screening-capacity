@@ -1,0 +1,34 @@
+{
+  "project": "Technology screening and capacity analysis",
+  "software_baseline": "1.1.0",
+  "published_baseline_doi": "10.5281/zenodo.24186153",
+  "changes": [
+    "Integer-ratio allocation targets and exact tie-block intersections for measured query bands",
+    "Local inverse tolerance, underflow guards and a separate strict empirical inverse comparison",
+    "Aggregate diagnostics from the accompanying reviewer inputs and seven output reference tables",
+    "All eight figures in the root figures/all modes, with optional native Draw export",
+    "A separate immutable historical support pair for version 1.1.0 derivative parity",
+    "Additional endpoint, inverse and finite-menu regression suites in root synthetic/all modes"
+  ],
+  "validation_limits": [
+    "Analyses are retrospective; geographic exclusions reuse the observed survey sources.",
+    "Draw/PDF and scientific checks documented for the tested Linux Python 3.12 environment.",
+    "A local case-mass tolerance and a strict inverse need not select the same quota across a case-free plateau.",
+    "Country-omission sequences concern fixed fits and allocations; they describe sensitivity of reported country means."
+  ],
+  "empirical_replay": "Phase 3 matched the archived H7 tables byte for byte. After the Phase 5 changes, a new 268-fit H7 run matched all 67 fit locks, 420 displayed values and 384 policy sequences. Eleven of twelve CSV files changed at numerical precision. See NUMERICAL_CONTRACT_CONTEXT.json.",
+  "numerical_contract_context": "NUMERICAL_CONTRACT_CONTEXT.json",
+  "release_metadata": "RELEASE_STATE.json",
+  "historical_metadata": "provenance/v1.1.0/",
+  "scientific_validation_record_date": "2026-11-22",
+  "article_title": "Technology Measurement and the Limits of Capacity Substitution in Firm Screening",
+  "prepared_on": "2026-11-27",
+  "status_at_packaging": "prepared_for_release",
+  "software_version": "1.2.0",
+  "source_distribution_sha256": "ce29e9470e4f1f743f9594fe729dee74956db7b0a6b91c58964f11f5737dd122",
+  "final_preparation_input_sha256": "07152df5782d90207a9aa31b87103c819ea5be13d9892bdbe0abb7e32decfbdc",
+  "packaging_scope": "Current documentation, release metadata and active inventories only. All scientific source files, inputs, reporting tables, graphics, licences and historical provenance are unchanged from the verified source distribution.",
+  "historical_validation_input_manifest_sha256": "ed0961f0df55b4a51da285119d8f1a4b6a242cb1c7de97ffd6464b5d54b8ea07",
+  "external_publication_performed_by_packaging": false,
+  "metadata_scope": "Historical scientific development and immutable final packaging state; subsequent publication is recorded externally."
+}

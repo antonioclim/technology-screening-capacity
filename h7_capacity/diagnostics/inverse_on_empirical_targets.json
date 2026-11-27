@@ -1,0 +1,846 @@
+{
+  "status": "PASS",
+  "input_sha256": "6d77d3ffb9dcef2ca4534e1c438ddd2e0b357eb852e6c5b48aa5fa6c3cbe2f0e",
+  "primitive_sha256": "2765687b5f8a4db7cf4da3fcf3d00f4f04b2205b4406659462c89a36797ff7fb",
+  "h7_driver_sha256": "d11eab0dd6d06c2d09ba2346c1164dc3c3f5e2d0bfcf8ced9f6162ff191fac95",
+  "validator_sha256": "547ed0ced7ba13d4f9ace6c8f33f59b6921ac9962806baf9f1144e0b76892c1c",
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "all_fits": 268,
+  "outer_source_model_quota_groups": 112,
+  "accounting": "112 groups \u00d7 (seven policy calls plus a second call for B as the common anchor) = 896 calls. Each nonduplicate-policy sensitivity summary uses 784 calls.",
+  "method": "Strict rational inversion uses the supplied binary64 baseline scores and weights. The literal-target analysis keeps the rounded case mass actually passed to the H7 inverse. The second analysis calculates the unrounded sum of products of the same supplied weights, binary labels and represented allocation probabilities. The first attaining quota is returned analytically on the piecewise-linear curve. Strict infeasibility is counted separately. A difference is calculated as 100 times the rational difference between the exact alternative quota and the represented production result, rounded only for reporting in percentage points.",
+  "comparisons": [
+    {
+      "target_convention": "literal_rounded_argument",
+      "inverse_calls": 896,
+      "feasible_exact_targets": 896,
+      "positive_targets_above_exact_feasible_total": 0,
+      "max_abs_source_quota_difference_pp": 3.0434374146894436,
+      "absolute_quota_difference_above_1e-9_pp": 33,
+      "absolute_quota_difference_above_0.01_pp": 33,
+      "absolute_quota_difference_above_1_pp": 20,
+      "excluding_repeated_baseline_reference": {
+        "inverse_calls": 784,
+        "feasible_exact_targets": 784,
+        "positive_targets_above_exact_feasible_total": 0,
+        "max_abs_source_quota_difference_pp": 3.0434374146894436,
+        "absolute_quota_difference_above_1e-9_pp": 21,
+        "absolute_quota_difference_above_0.01_pp": 21,
+        "absolute_quota_difference_above_1_pp": 14
+      },
+      "primary_equal_country_contrast": [
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 0.024950892489804786
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 9.895110341502982e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.6027573709037304e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -1.5179744705664571e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 4.672418560000749e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -2.5902374000074363e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.209149908182001e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 0.4032548875260329
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 4.3947206777973623e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.6991387131871e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.603425876768004e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -4.659082313604988e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 2.0517424594097274e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 8.013336499854354e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 0.23631372587078783
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 0.17828703430712295
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -5.236897015866794e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 2.4735232718821265e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 2.3256745450550705e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 8.001520882690561e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 3.341605329466182e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 0.3675423369431016
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 9.759659255377386e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 4.0109648731716515e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.1237303586827977e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 8.428737205640577e-17
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 0.05103978885074115
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 2.4863891270468035e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.1398138115341944e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.3526022778819638e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.3703304903042104e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 8.062106677897148e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 7.201181515390533e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.1194275151500293e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 6.968159721284235e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.5992438181717054e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 9.924189320490738e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.0199069209981142e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 3.817716591138467e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 4.317442304315742e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -3.6681159630296846e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 4.455550153823605e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -3.9514571917527314e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -9.474517361352788e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -2.2747062002470662e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -9.056499742554552e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -2.2851029439129098e-17
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -1.227377567793173e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -1.1754457303559954e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 3.5425217381369806e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -3.3796573232638614e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -2.8024523088813006e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -1.7461282021128456e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 4.558806987145799e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 3.045883764503181e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -2.893746642041899e-15
+        }
+      ]
+    },
+    {
+      "target_convention": "full_precision_product_of_represented_probabilities",
+      "inverse_calls": 896,
+      "feasible_exact_targets": 896,
+      "positive_targets_above_exact_feasible_total": 0,
+      "max_abs_source_quota_difference_pp": 3.088288020681179e-14,
+      "absolute_quota_difference_above_1e-9_pp": 0,
+      "absolute_quota_difference_above_0.01_pp": 0,
+      "absolute_quota_difference_above_1_pp": 0,
+      "excluding_repeated_baseline_reference": {
+        "inverse_calls": 784,
+        "feasible_exact_targets": 784,
+        "positive_targets_above_exact_feasible_total": 0,
+        "max_abs_source_quota_difference_pp": 3.088288020681179e-14,
+        "absolute_quota_difference_above_1e-9_pp": 0,
+        "absolute_quota_difference_above_0.01_pp": 0,
+        "absolute_quota_difference_above_1_pp": 0
+      },
+      "primary_equal_country_contrast": [
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 3.996544896858004e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 6.471166846247182e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.8269576450097827e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -6.970588612310949e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.9175427824157072e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -7.021252800014738e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.2,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -4.005890515029913e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -1.205107706747711e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.351886799748293e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 3.615022106469962e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 2.0940814177102165e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -7.864318166523198e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 8.337754892785776e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.35,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.1132758673067989e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 6.443300698281984e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -1.0345252215007652e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -6.786130830600092e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 2.564938545616984e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 2.1435870791496584e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.106909429076395e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.5,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 3.0171798225949346e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -1.6698608173441116e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 4.944051069472803e-16
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 4.078245891815841e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 2.0842749905223318e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -2.684554420047835e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -2.789988447310519e-15
+        },
+        {
+          "learner": "logistic",
+          "quota": 0.75,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -8.516469664788844e-17
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.502693210403784e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 8.4850729430379145e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 7.663559652647374e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 9.372703997536493e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 9.2975161229569e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.1782921734580381e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.2,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 3.0933127688080094e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 2.557215755321178e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.4840414386224386e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 2.1847782263932058e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -1.2808510650315537e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -4.497356658526884e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -5.182294156348559e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.35,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -3.9911310855205564e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 4.143654995171882e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -3.0139395434005665e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -2.5224571416080856e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -7.887672943207822e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -5.413070668607993e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -2.351792998574802e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.5,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -6.667412202788299e-16
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "B",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.9448700302883464e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "Band_0.1",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -1.4158051166362603e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "Band_0.25",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -2.550098776791384e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "Band_0.5",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -1.9366458526708065e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "Full",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 1.8594048719804484e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "SectorFixed",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": 4.768427316795091e-15
+        },
+        {
+          "learner": "tree",
+          "quota": 0.75,
+          "policy": "Selected",
+          "complete_primary_12_sources": true,
+          "alternative_minus_reported_minimum_quota_pp": -2.440482619725689e-15
+        }
+      ]
+    }
+  ]
+}

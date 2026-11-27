@@ -1,0 +1,23 @@
+{
+  "version": "1.1.0",
+  "doi": "10.5281/zenodo.24186153",
+  "concept_doi": "10.5281/zenodo.24000395",
+  "published_at": "2026-11-13T07:13:12Z",
+  "github_commit": "a09b022e50b1f5d05b8f8d722d3ba2c685e0c339",
+  "github_tag": "https://github.com/antonioclim/technology-screening-capacity/releases/tag/v1.1.0",
+  "release_assets": [
+    {
+      "filename": "PAPERE_SOFTWARE_v1.1.0.zip",
+      "bytes": 3230225,
+      "sha256": "c4e43cd0685ab566866b45fe522f1be1a1b3612241ea70be937aa4ae6ec7b9a4",
+      "matches_github_metadata_and_zenodo_export": true
+    },
+    {
+      "filename": "SHA256SUMS.txt",
+      "bytes": 93,
+      "sha256": "4c34a5c0cd2d4de4f5eb174935252b41869e76bf27e7db62b847e45a31b9a6ad",
+      "matches_github_metadata_and_zenodo_export": true
+    }
+  ],
+  "historical_snapshot_scope": "The original metadata and checksums in this directory are unchanged historical files. They are relative to the complete v1.1.0 tree. Its RELEASE_STATE.json describes the pre-publication packaging date. The subsequent release is recorded above."
+}

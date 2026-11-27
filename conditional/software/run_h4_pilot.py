@@ -360,7 +360,7 @@ def run(raw_path,frozen_path,h1_path,protocol_path,addendum_path,output,prepare_
                  'policies':protocol['policies'],'quotas':protocol['quotas'],'all_required_rows_present':True,
                  'invariance_fold_checks':len(invariance),'row_records_identifiers_predictions_written':False,
                  'runtime':{'python':platform.python_version(),'numpy':np.__version__,'pandas':pd.__version__,'scipy':scipy.__version__,'sklearn':sklearn.__version__},
-                 'code_sha256':{p.name:digest(p) for p in [Path(__file__),Path(__file__).with_name('pilot_primitives.py'),Path(__file__).with_name('pilot_data.py')]},
+                 'code_sha256':{p.name:digest(p) for p in [Path(__file__),Path(__file__).with_name('pilot_primitives.py'),Path(__file__).with_name('pilot_data.py'),Path(__file__).with_name('acquisition_primitives.py')]},
                  'scientific_limits':protocol['uncertainty'],'finance_label':protocol['cohorts']['finance_planning']['event']}
         write_json(output/'RUN_STATUS.json',receipt)
         return receipt

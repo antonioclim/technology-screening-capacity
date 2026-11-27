@@ -1,0 +1,385 @@
+family,quota,basis,omitted_country,menu,winner_sequence,same_sequence_as_full
+logistic,0.2,weighted,NONE,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,NONE,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Bangladesh,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Bangladesh,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Brazil,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Brazil,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Croatia,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Croatia,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Ethiopia,acquisition6,Full > Band_0.5 > B,False
+logistic,0.2,weighted,Ethiopia,extended7,Full > Band_0.5 > B,False
+logistic,0.2,weighted,Georgia,acquisition6,Full > Band_0.25 > B,False
+logistic,0.2,weighted,Georgia,extended7,Full > Band_0.25 > B,False
+logistic,0.2,weighted,Ghana,acquisition6,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.2,weighted,Ghana,extended7,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.2,weighted,India,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,India,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Kenya,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Kenya,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Republic of Korea,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Republic of Korea,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Senegal,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Senegal,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Viet Nam,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,weighted,Viet Nam,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,NONE,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,NONE,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Bangladesh,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Bangladesh,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Brazil,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Brazil,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Croatia,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Croatia,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Ethiopia,acquisition6,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.2,count,Ethiopia,extended7,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.2,count,Georgia,acquisition6,Full > Band_0.25 > B,False
+logistic,0.2,count,Georgia,extended7,Full > Band_0.25 > B,False
+logistic,0.2,count,Ghana,acquisition6,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.2,count,Ghana,extended7,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.2,count,India,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,India,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Kenya,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Kenya,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Republic of Korea,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Republic of Korea,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Senegal,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Senegal,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Viet Nam,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.2,count,Viet Nam,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.35,weighted,NONE,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,NONE,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Bangladesh,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Bangladesh,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Brazil,acquisition6,Full > Band_0.25 > B,False
+logistic,0.35,weighted,Brazil,extended7,Full > Band_0.25 > B,False
+logistic,0.35,weighted,Croatia,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Croatia,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Ethiopia,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Ethiopia,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Georgia,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Georgia,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Ghana,acquisition6,Full > Band_0.25 > B,False
+logistic,0.35,weighted,Ghana,extended7,Full > Band_0.25 > B,False
+logistic,0.35,weighted,India,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,India,extended7,SectorFixed > Band_0.5 > Band_0.25 > B,False
+logistic,0.35,weighted,Kenya,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Kenya,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Republic of Korea,acquisition6,Full > Band_0.25 > B,False
+logistic,0.35,weighted,Republic of Korea,extended7,Full > Band_0.25 > B,False
+logistic,0.35,weighted,Senegal,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Senegal,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Viet Nam,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,weighted,Viet Nam,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,NONE,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,NONE,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Bangladesh,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Bangladesh,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Brazil,acquisition6,Full > Band_0.25 > B,False
+logistic,0.35,count,Brazil,extended7,Full > Band_0.25 > B,False
+logistic,0.35,count,Croatia,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Croatia,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Ethiopia,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Ethiopia,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Georgia,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Georgia,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Ghana,acquisition6,Full > Band_0.25 > B,False
+logistic,0.35,count,Ghana,extended7,Full > Band_0.25 > B,False
+logistic,0.35,count,India,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,India,extended7,SectorFixed > Band_0.5 > Band_0.25 > B,False
+logistic,0.35,count,Kenya,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Kenya,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Republic of Korea,acquisition6,Full > Band_0.25 > B,False
+logistic,0.35,count,Republic of Korea,extended7,Full > Band_0.25 > B,False
+logistic,0.35,count,Senegal,acquisition6,Full > Band_0.25 > B,False
+logistic,0.35,count,Senegal,extended7,Full > Band_0.25 > B,False
+logistic,0.35,count,Viet Nam,acquisition6,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.35,count,Viet Nam,extended7,Full > Band_0.5 > Band_0.25 > B,True
+logistic,0.5,weighted,NONE,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,NONE,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Bangladesh,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Bangladesh,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Brazil,acquisition6,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.5,weighted,Brazil,extended7,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.5,weighted,Croatia,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Croatia,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Ethiopia,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Ethiopia,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Georgia,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Georgia,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Ghana,acquisition6,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.5,weighted,Ghana,extended7,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.5,weighted,India,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,India,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Kenya,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Kenya,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Republic of Korea,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Republic of Korea,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Senegal,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Senegal,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Viet Nam,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,weighted,Viet Nam,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,NONE,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,NONE,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Bangladesh,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Bangladesh,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Brazil,acquisition6,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.5,count,Brazil,extended7,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.5,count,Croatia,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Croatia,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Ethiopia,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Ethiopia,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Georgia,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Georgia,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Ghana,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Ghana,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,India,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,India,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Kenya,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Kenya,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Republic of Korea,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Republic of Korea,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Senegal,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Senegal,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Viet Nam,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.5,count,Viet Nam,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,NONE,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,NONE,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,Bangladesh,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,Bangladesh,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,Brazil,acquisition6,Full > Band_0.5 > B,False
+logistic,0.75,weighted,Brazil,extended7,Full > Band_0.5 > B,False
+logistic,0.75,weighted,Croatia,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,Croatia,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,Ethiopia,acquisition6,Full > Band_0.5 > Band_0.1 > B,False
+logistic,0.75,weighted,Ethiopia,extended7,Full > Band_0.5 > Band_0.1 > B,False
+logistic,0.75,weighted,Georgia,acquisition6,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.75,weighted,Georgia,extended7,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.75,weighted,Ghana,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,Ghana,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,India,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,India,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,Kenya,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,Kenya,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,Republic of Korea,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,Republic of Korea,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,weighted,Senegal,acquisition6,Band_0.5 > Band_0.25 > Band_0.1 > B,False
+logistic,0.75,weighted,Senegal,extended7,Band_0.5 > Band_0.25 > Band_0.1 > B,False
+logistic,0.75,weighted,Viet Nam,acquisition6,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.75,weighted,Viet Nam,extended7,Full > Band_0.5 > Band_0.25 > B,False
+logistic,0.75,count,NONE,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,NONE,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Bangladesh,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Bangladesh,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Brazil,acquisition6,Full > Band_0.5 > B,False
+logistic,0.75,count,Brazil,extended7,Full > Band_0.5 > B,False
+logistic,0.75,count,Croatia,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Croatia,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Ethiopia,acquisition6,Full > Band_0.5 > Band_0.1 > B,False
+logistic,0.75,count,Ethiopia,extended7,Full > Band_0.5 > Band_0.1 > B,False
+logistic,0.75,count,Georgia,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Georgia,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Ghana,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Ghana,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,India,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,India,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Kenya,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Kenya,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Republic of Korea,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Republic of Korea,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Senegal,acquisition6,Band_0.5 > Band_0.25 > Band_0.1 > B,False
+logistic,0.75,count,Senegal,extended7,Band_0.5 > Band_0.25 > Band_0.1 > B,False
+logistic,0.75,count,Viet Nam,acquisition6,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+logistic,0.75,count,Viet Nam,extended7,Full > Band_0.5 > Band_0.25 > Band_0.1 > B,True
+tree,0.2,weighted,NONE,acquisition6,Band_0.5 > B,True
+tree,0.2,weighted,NONE,extended7,SectorFixed > Band_0.5 > B,True
+tree,0.2,weighted,Bangladesh,acquisition6,Band_0.5 > B,True
+tree,0.2,weighted,Bangladesh,extended7,SectorFixed > Band_0.5 > B,True
+tree,0.2,weighted,Brazil,acquisition6,Band_0.1 > B,False
+tree,0.2,weighted,Brazil,extended7,SectorFixed > B,False
+tree,0.2,weighted,Croatia,acquisition6,Band_0.5 > B,True
+tree,0.2,weighted,Croatia,extended7,SectorFixed > B,False
+tree,0.2,weighted,Ethiopia,acquisition6,Band_0.5 > B,True
+tree,0.2,weighted,Ethiopia,extended7,SectorFixed > Band_0.5 > B,True
+tree,0.2,weighted,Georgia,acquisition6,Band_0.5 > B,True
+tree,0.2,weighted,Georgia,extended7,SectorFixed > Band_0.5 > B,True
+tree,0.2,weighted,Ghana,acquisition6,Band_0.5 > B,True
+tree,0.2,weighted,Ghana,extended7,SectorFixed > B,False
+tree,0.2,weighted,India,acquisition6,Band_0.5 > B,True
+tree,0.2,weighted,India,extended7,SectorFixed > B,False
+tree,0.2,weighted,Kenya,acquisition6,Band_0.5 > B,True
+tree,0.2,weighted,Kenya,extended7,SectorFixed > B,False
+tree,0.2,weighted,Republic of Korea,acquisition6,Band_0.5 > B,True
+tree,0.2,weighted,Republic of Korea,extended7,SectorFixed > Band_0.5 > B,True
+tree,0.2,weighted,Senegal,acquisition6,Band_0.5 > B,True
+tree,0.2,weighted,Senegal,extended7,SectorFixed > Band_0.5 > B,True
+tree,0.2,weighted,Viet Nam,acquisition6,Band_0.5 > B,True
+tree,0.2,weighted,Viet Nam,extended7,SectorFixed > Band_0.5 > B,True
+tree,0.2,count,NONE,acquisition6,Band_0.5 > B,True
+tree,0.2,count,NONE,extended7,SectorFixed > B,True
+tree,0.2,count,Bangladesh,acquisition6,Band_0.5 > B,True
+tree,0.2,count,Bangladesh,extended7,SectorFixed > B,True
+tree,0.2,count,Brazil,acquisition6,Band_0.1 > B,False
+tree,0.2,count,Brazil,extended7,SectorFixed > B,True
+tree,0.2,count,Croatia,acquisition6,Band_0.5 > B,True
+tree,0.2,count,Croatia,extended7,SectorFixed > B,True
+tree,0.2,count,Ethiopia,acquisition6,Band_0.5 > B,True
+tree,0.2,count,Ethiopia,extended7,SectorFixed > Band_0.5 > B,False
+tree,0.2,count,Georgia,acquisition6,Band_0.5 > B,True
+tree,0.2,count,Georgia,extended7,SectorFixed > Band_0.5 > B,False
+tree,0.2,count,Ghana,acquisition6,Band_0.5 > B,True
+tree,0.2,count,Ghana,extended7,SectorFixed > B,True
+tree,0.2,count,India,acquisition6,Band_0.5 > B,True
+tree,0.2,count,India,extended7,SectorFixed > B,True
+tree,0.2,count,Kenya,acquisition6,Band_0.5 > B,True
+tree,0.2,count,Kenya,extended7,SectorFixed > B,True
+tree,0.2,count,Republic of Korea,acquisition6,Band_0.5 > B,True
+tree,0.2,count,Republic of Korea,extended7,SectorFixed > B,True
+tree,0.2,count,Senegal,acquisition6,Band_0.5 > B,True
+tree,0.2,count,Senegal,extended7,SectorFixed > B,True
+tree,0.2,count,Viet Nam,acquisition6,Band_0.5 > B,True
+tree,0.2,count,Viet Nam,extended7,SectorFixed > Band_0.5 > B,False
+tree,0.35,weighted,NONE,acquisition6,Band_0.25 > B,True
+tree,0.35,weighted,NONE,extended7,Band_0.25 > B,True
+tree,0.35,weighted,Bangladesh,acquisition6,Band_0.25 > B,True
+tree,0.35,weighted,Bangladesh,extended7,Band_0.25 > B,True
+tree,0.35,weighted,Brazil,acquisition6,Band_0.25 > B,True
+tree,0.35,weighted,Brazil,extended7,Band_0.25 > B,True
+tree,0.35,weighted,Croatia,acquisition6,Band_0.25 > B,True
+tree,0.35,weighted,Croatia,extended7,Band_0.25 > B,True
+tree,0.35,weighted,Ethiopia,acquisition6,Band_0.25 > B,True
+tree,0.35,weighted,Ethiopia,extended7,Band_0.25 > B,True
+tree,0.35,weighted,Georgia,acquisition6,Full > {Band_0.1 = Band_0.25} > B,False
+tree,0.35,weighted,Georgia,extended7,SectorFixed > {Band_0.1 = Band_0.25} > B,False
+tree,0.35,weighted,Ghana,acquisition6,Band_0.25 > B,True
+tree,0.35,weighted,Ghana,extended7,Band_0.25 > B,True
+tree,0.35,weighted,India,acquisition6,Band_0.25 > B,True
+tree,0.35,weighted,India,extended7,Band_0.25 > B,True
+tree,0.35,weighted,Kenya,acquisition6,Band_0.25 > B,True
+tree,0.35,weighted,Kenya,extended7,Band_0.25 > B,True
+tree,0.35,weighted,Republic of Korea,acquisition6,Band_0.25 > B,True
+tree,0.35,weighted,Republic of Korea,extended7,Band_0.25 > B,True
+tree,0.35,weighted,Senegal,acquisition6,Full > Band_0.25 > B,False
+tree,0.35,weighted,Senegal,extended7,Full > Band_0.25 > B,False
+tree,0.35,weighted,Viet Nam,acquisition6,Band_0.25 > B,True
+tree,0.35,weighted,Viet Nam,extended7,Band_0.25 > B,True
+tree,0.35,count,NONE,acquisition6,Band_0.25 > B,True
+tree,0.35,count,NONE,extended7,Band_0.25 > B,True
+tree,0.35,count,Bangladesh,acquisition6,Band_0.25 > B,True
+tree,0.35,count,Bangladesh,extended7,Band_0.25 > B,True
+tree,0.35,count,Brazil,acquisition6,Band_0.25 > B,True
+tree,0.35,count,Brazil,extended7,Band_0.25 > B,True
+tree,0.35,count,Croatia,acquisition6,Band_0.25 > B,True
+tree,0.35,count,Croatia,extended7,Band_0.25 > B,True
+tree,0.35,count,Ethiopia,acquisition6,Band_0.25 > B,True
+tree,0.35,count,Ethiopia,extended7,Band_0.25 > B,True
+tree,0.35,count,Georgia,acquisition6,Full > {Band_0.1 = Band_0.25} > B,False
+tree,0.35,count,Georgia,extended7,SectorFixed > {Band_0.1 = Band_0.25} > B,False
+tree,0.35,count,Ghana,acquisition6,Band_0.25 > B,True
+tree,0.35,count,Ghana,extended7,Band_0.25 > B,True
+tree,0.35,count,India,acquisition6,Band_0.25 > B,True
+tree,0.35,count,India,extended7,Band_0.25 > B,True
+tree,0.35,count,Kenya,acquisition6,Band_0.25 > B,True
+tree,0.35,count,Kenya,extended7,Band_0.25 > B,True
+tree,0.35,count,Republic of Korea,acquisition6,Band_0.25 > B,True
+tree,0.35,count,Republic of Korea,extended7,Band_0.25 > B,True
+tree,0.35,count,Senegal,acquisition6,Full > Band_0.25 > B,False
+tree,0.35,count,Senegal,extended7,Full > Band_0.25 > B,False
+tree,0.35,count,Viet Nam,acquisition6,Band_0.25 > B,True
+tree,0.35,count,Viet Nam,extended7,Band_0.25 > B,True
+tree,0.5,weighted,NONE,acquisition6,Full > Band_0.5 > Band_0.1 > B,True
+tree,0.5,weighted,NONE,extended7,Full > Band_0.5 > Band_0.1 > B,True
+tree,0.5,weighted,Bangladesh,acquisition6,Full > Band_0.5 > B,False
+tree,0.5,weighted,Bangladesh,extended7,Full > Band_0.5 > B,False
+tree,0.5,weighted,Brazil,acquisition6,Band_0.5 > Band_0.1 > B,False
+tree,0.5,weighted,Brazil,extended7,Band_0.5 > Band_0.1 > B,False
+tree,0.5,weighted,Croatia,acquisition6,Full > Band_0.5 > Band_0.1 > B,True
+tree,0.5,weighted,Croatia,extended7,Full > Band_0.5 > Band_0.1 > B,True
+tree,0.5,weighted,Ethiopia,acquisition6,Band_0.1 > B,False
+tree,0.5,weighted,Ethiopia,extended7,Band_0.1 > B,False
+tree,0.5,weighted,Georgia,acquisition6,Full > Band_0.5 > Band_0.1 > B,True
+tree,0.5,weighted,Georgia,extended7,Full > Band_0.5 > Band_0.1 > B,True
+tree,0.5,weighted,Ghana,acquisition6,Full > Band_0.5 > Band_0.1 > B,True
+tree,0.5,weighted,Ghana,extended7,Full > Band_0.5 > Band_0.1 > B,True
+tree,0.5,weighted,India,acquisition6,Band_0.5 > Band_0.1 > B,False
+tree,0.5,weighted,India,extended7,Band_0.5 > Band_0.1 > B,False
+tree,0.5,weighted,Kenya,acquisition6,Band_0.5 > Band_0.1 > B,False
+tree,0.5,weighted,Kenya,extended7,Band_0.5 > Band_0.1 > B,False
+tree,0.5,weighted,Republic of Korea,acquisition6,Full > Band_0.5 > Band_0.1 > B,True
+tree,0.5,weighted,Republic of Korea,extended7,Full > Band_0.5 > Band_0.1 > B,True
+tree,0.5,weighted,Senegal,acquisition6,Full > Band_0.1 > B,False
+tree,0.5,weighted,Senegal,extended7,Full > Band_0.1 > B,False
+tree,0.5,weighted,Viet Nam,acquisition6,Full > Band_0.5 > B,False
+tree,0.5,weighted,Viet Nam,extended7,Full > Band_0.5 > B,False
+tree,0.5,count,NONE,acquisition6,Full > Band_0.5 > B,True
+tree,0.5,count,NONE,extended7,Full > Band_0.5 > B,True
+tree,0.5,count,Bangladesh,acquisition6,Full > Band_0.5 > B,True
+tree,0.5,count,Bangladesh,extended7,Full > Band_0.5 > B,True
+tree,0.5,count,Brazil,acquisition6,Band_0.5 > Band_0.1 > B,False
+tree,0.5,count,Brazil,extended7,Band_0.5 > Band_0.1 > B,False
+tree,0.5,count,Croatia,acquisition6,Full > Band_0.5 > B,True
+tree,0.5,count,Croatia,extended7,Full > Band_0.5 > B,True
+tree,0.5,count,Ethiopia,acquisition6,Band_0.1 > B,False
+tree,0.5,count,Ethiopia,extended7,Band_0.1 > B,False
+tree,0.5,count,Georgia,acquisition6,Full > Band_0.5 > B,True
+tree,0.5,count,Georgia,extended7,Full > Band_0.5 > B,True
+tree,0.5,count,Ghana,acquisition6,Full > Band_0.5 > B,True
+tree,0.5,count,Ghana,extended7,Full > Band_0.5 > B,True
+tree,0.5,count,India,acquisition6,Band_0.5 > B,False
+tree,0.5,count,India,extended7,Band_0.5 > B,False
+tree,0.5,count,Kenya,acquisition6,Band_0.5 > B,False
+tree,0.5,count,Kenya,extended7,Band_0.5 > B,False
+tree,0.5,count,Republic of Korea,acquisition6,Full > Band_0.5 > B,True
+tree,0.5,count,Republic of Korea,extended7,Full > Band_0.5 > B,True
+tree,0.5,count,Senegal,acquisition6,Full > Band_0.5 > B,True
+tree,0.5,count,Senegal,extended7,Full > Band_0.5 > B,True
+tree,0.5,count,Viet Nam,acquisition6,Full > Band_0.5 > B,True
+tree,0.5,count,Viet Nam,extended7,Full > Band_0.5 > B,True
+tree,0.75,weighted,NONE,acquisition6,Band_0.1 > B,True
+tree,0.75,weighted,NONE,extended7,Band_0.1 > B,True
+tree,0.75,weighted,Bangladesh,acquisition6,Band_0.1 > B,True
+tree,0.75,weighted,Bangladesh,extended7,Band_0.1 > B,True
+tree,0.75,weighted,Brazil,acquisition6,Band_0.1 > B,True
+tree,0.75,weighted,Brazil,extended7,Band_0.1 > B,True
+tree,0.75,weighted,Croatia,acquisition6,Band_0.1 > B,True
+tree,0.75,weighted,Croatia,extended7,Band_0.1 > B,True
+tree,0.75,weighted,Ethiopia,acquisition6,Band_0.1 > B,True
+tree,0.75,weighted,Ethiopia,extended7,Band_0.1 > B,True
+tree,0.75,weighted,Georgia,acquisition6,Band_0.1 > B,True
+tree,0.75,weighted,Georgia,extended7,Band_0.1 > B,True
+tree,0.75,weighted,Ghana,acquisition6,Band_0.1 > B,True
+tree,0.75,weighted,Ghana,extended7,Band_0.1 > B,True
+tree,0.75,weighted,India,acquisition6,Band_0.1 > B,True
+tree,0.75,weighted,India,extended7,Band_0.1 > B,True
+tree,0.75,weighted,Kenya,acquisition6,Band_0.1 > B,True
+tree,0.75,weighted,Kenya,extended7,Band_0.1 > B,True
+tree,0.75,weighted,Republic of Korea,acquisition6,Band_0.1 > B,True
+tree,0.75,weighted,Republic of Korea,extended7,Band_0.1 > B,True
+tree,0.75,weighted,Senegal,acquisition6,Band_0.1 > B,True
+tree,0.75,weighted,Senegal,extended7,Band_0.1 > B,True
+tree,0.75,weighted,Viet Nam,acquisition6,Band_0.25 > B,False
+tree,0.75,weighted,Viet Nam,extended7,Band_0.25 > B,False
+tree,0.75,count,NONE,acquisition6,Band_0.1 > B,True
+tree,0.75,count,NONE,extended7,Band_0.1 > B,True
+tree,0.75,count,Bangladesh,acquisition6,Band_0.1 > B,True
+tree,0.75,count,Bangladesh,extended7,Band_0.1 > B,True
+tree,0.75,count,Brazil,acquisition6,Band_0.1 > B,True
+tree,0.75,count,Brazil,extended7,Band_0.1 > B,True
+tree,0.75,count,Croatia,acquisition6,Band_0.1 > B,True
+tree,0.75,count,Croatia,extended7,Band_0.1 > B,True
+tree,0.75,count,Ethiopia,acquisition6,Band_0.1 > B,True
+tree,0.75,count,Ethiopia,extended7,Band_0.1 > B,True
+tree,0.75,count,Georgia,acquisition6,Band_0.1 > B,True
+tree,0.75,count,Georgia,extended7,Band_0.1 > B,True
+tree,0.75,count,Ghana,acquisition6,Band_0.1 > B,True
+tree,0.75,count,Ghana,extended7,Band_0.1 > B,True
+tree,0.75,count,India,acquisition6,Band_0.1 > B,True
+tree,0.75,count,India,extended7,Band_0.1 > B,True
+tree,0.75,count,Kenya,acquisition6,Band_0.1 > B,True
+tree,0.75,count,Kenya,extended7,Band_0.1 > B,True
+tree,0.75,count,Republic of Korea,acquisition6,Band_0.1 > B,True
+tree,0.75,count,Republic of Korea,extended7,Band_0.1 > B,True
+tree,0.75,count,Senegal,acquisition6,Band_0.1 > B,True
+tree,0.75,count,Senegal,extended7,Band_0.1 > B,True
+tree,0.75,count,Viet Nam,acquisition6,Band_0.25 > B,False
+tree,0.75,count,Viet Nam,extended7,Band_0.25 > B,False

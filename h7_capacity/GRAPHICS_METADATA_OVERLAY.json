@@ -1,0 +1,24 @@
+{
+  "schema": "firm-screening.graphics-metadata-overlay.v1",
+  "scope": "Graphics metadata adaptation for the reproducibility distribution. Historical provenance, numeric inputs, CSV output pins and independent numerical support are preserved.",
+  "base_provenance_sha256": "a116b62abd08dd2d5b2fc42944b3b9cbf4e77fcf013596c6e5daac844f092075",
+  "source_script_overrides": {
+    "build_h7_capacity.py": {
+      "original_sha256": "c60a22162265f1e06060754a5ec6eb7a26f9430dbb9f6f02a3bf2af25bae7a7e",
+      "review_sha256": "70dc1596428ca3216557c806a97e0942ace5bbd7ffb4e52492df026b98233d33"
+    },
+    "svg_to_native_odg.py": {
+      "original_sha256": "ab83eca6fae796510f4fee1e4a9a9594b3e8f2b462e936f5be33dc9bbb2eaf1c",
+      "review_sha256": "b8fe1defdd2eba12af0ced2baa73a75325a08201701851cb02135b366c35fccb"
+    }
+  },
+  "rebuild_hash_overrides": {
+    "derived/Figure_3_capacity_q50.png": {
+      "original_sha256": "f109f61dc9950a8dd7181c0d8e5d93729717b88757871a73198709d456bfc290",
+      "review_sha256": "86aa4ad48a1337439cb452227646db862012df3907f56ed8bcb98e4100a39ca6",
+      "reason": "Author text chunk removed; retained image-data chunks are identical."
+    }
+  },
+  "original_provenance_unmodified": true,
+  "numeric_data_or_models_changed": false
+}

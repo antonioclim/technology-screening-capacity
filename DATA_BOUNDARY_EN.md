@@ -1,10 +1,12 @@
 # Data boundary
 
-The repository contains source code, protocols, reported statistical aggregates and the eight CSV inputs for the six figures. It excludes the manuscript and submission documents.
+The candidate supplies source code, public protocols, statistical aggregates and the source materials for three main and five supplementary figures. The manuscript and submission documents are distributed separately.
 
 ## Included outputs
 
-The pooled and transfer tables support the historical coding comparisons. H4/H5 tables report cross-country policy, contrast and function summaries. H7 tables report country-level results and equal-country means. Figure inputs contain the corresponding reported contrasts and composition measures.
+The pooled and transfer tables support the historical coding comparisons. H4/H5 tables report cross-country policy, contrast and function summaries. The eight CSVs in `figures/inputs/` supply the six original plots (Figures 1, 2 and S1–S4).
+
+Three aggregate inputs in `h7_capacity/diagnostics/input/` support the capacity and query-policy analyses. The equal-country policy summaries supply Figure 3 and both policy menus. Country-level policy results supply the country-omission analysis and Figure S5. The selector projection contains cross-validation mean yields for five query bands, keyed by held-out group, model and quota. Seven diagnostic reference CSVs report penalty intervals, country-omission sequences and selector comparisons. The separate inverse-sensitivity JSON contains summary counts, differences and hashes; the optional check regenerates those summaries from an authorised local data file.
 
 These are statistical reporting tables, not establishment records or individual contact lists. A field called `contact_probability` must be interpreted together with its aggregation keys; the name alone does not indicate row-level data.
 

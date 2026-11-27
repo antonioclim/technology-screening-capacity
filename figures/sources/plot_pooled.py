@@ -228,11 +228,11 @@ def save(fig, stem):
     png_buffer = BytesIO()
     fig.savefig(png_buffer, format="png", dpi=300, metadata={
         "Software": f"Matplotlib {mpl.__version__}", "Title": title,
-        "Description": description, "Author": "Antonio Clim",
+        "Description": description, 
     })
     pdf_buffer = BytesIO()
     fig.savefig(pdf_buffer, format="pdf", metadata={
-        "Title": title, "Subject": description, "Author": "Antonio Clim",
+        "Title": title, "Subject": description, 
         "Creator": f"Matplotlib {mpl.__version__}", "CreationDate": None, "ModDate": None,
     })
     plt.close(fig)

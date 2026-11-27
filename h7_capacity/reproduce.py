@@ -1,10 +1,11 @@
-"""Build and verify Paper E Table 5 and Figure 3 from pinned H7 aggregates.
+"""Build and verify Table 5 and Figure 3 from pinned H7 aggregates.
 
 Run from the proposed repository root:
   python h7_capacity/reproduce.py --output ../h7_capacity_output
 The candidate layout detects sibling frozen_v1.0.0 automatically.
 
-For an isolated overlay, also supply --source-repository PATH_TO_FROZEN_SOFTWARE.
+The default candidate uses the immutable original checker and its original primitive
+from historical_support for the published parity run. For an isolated overlay, supply --source-repository PATH_TO_FROZEN_SOFTWARE.
 No microdata, downloads, fitted models, publication or release action is used.
 """
 from __future__ import annotations
@@ -25,28 +26,50 @@ ROOT=Path(__file__).resolve().parent
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     default_source=ROOT.parent/'frozen_v1.0.0' if (ROOT.parent/'frozen_v1.0.0').is_dir() else ROOT.parent
-    parser.add_argument('--source-repository',type=Path,default=default_source)
+    parser.add_argument('--source-repository',type=Path,help='Original release tree providing both aggregated data and original support files')
     parser.add_argument('--output',type=Path,required=True)
-    args=parser.parse_args();source=args.source_repository.resolve();out=args.output.resolve()
+    args=parser.parse_args();source=(args.source_repository or default_source).resolve();out=args.output.resolve()
+    support = ROOT/'historical_support' if source == ROOT.parent else source
     if out.exists():parser.error('--output must be a new directory')
-    if source==out or source in out.parents or ROOT==out or ROOT in out.parents:
+    if source==out or source in out.parents or ROOT.parent==out or ROOT.parent in out.parents:
         parser.error('--output must be outside the software and H7 payloads')
     candidate_root=ROOT.parent if source==ROOT.parent/'frozen_v1.0.0' else None
     if candidate_root is not None and (out==candidate_root or candidate_root in out.parents):
         parser.error('--output must be outside the candidate repository')
-    provenance=json.loads((ROOT/'INTEGRATION_PROVENANCE.json').read_text())
-    for name,pin in provenance['source_scripts_unchanged'].items():
+    provenance_path=ROOT/'INTEGRATION_PROVENANCE.json'
+    provenance=json.loads(provenance_path.read_text())
+    source_pins=dict(provenance['source_scripts_unchanged'])
+    rebuild_pins=dict(provenance['expected_rebuild_hashes'])
+    review_overlay_path=ROOT/'GRAPHICS_METADATA_OVERLAY.json'
+    review_overlay=None
+    if review_overlay_path.exists():
+        review_overlay=json.loads(review_overlay_path.read_text())
+        if review_overlay.get('base_provenance_sha256')!=sha256(provenance_path.read_bytes()).hexdigest():
+            parser.error('Historical provenance differs from the review graphics overlay')
+        if set(review_overlay['source_script_overrides'])!={'build_h7_capacity.py','svg_to_native_odg.py'}:
+            parser.error('Review overlay may cover only the two metadata-adjusted graphics scripts')
+        if set(review_overlay['rebuild_hash_overrides'])!={'derived/Figure_3_capacity_q50.png'}:
+            parser.error('Review overlay must preserve every historical CSV output pin')
+        for name,change in review_overlay['source_script_overrides'].items():
+            if change['original_sha256']!=source_pins[name]:
+                parser.error('Original graphics source pin differs: '+name)
+            source_pins[name]=change['review_sha256']
+        for name,change in review_overlay['rebuild_hash_overrides'].items():
+            if change['original_sha256']!=rebuild_pins[name]:
+                parser.error('Original graphics output pin differs: '+name)
+            rebuild_pins[name]=change['review_sha256']
+    for name,pin in source_pins.items():
         if sha256((ROOT/name).read_bytes()).hexdigest()!=pin:
             parser.error('Archived H7 derivative source identity differs: '+name)
     for name,pin in provenance['original_support_file_sha256'].items():
-        path=source/name
+        path=support/name
         if not path.is_file() or sha256(path.read_bytes()).hexdigest()!=pin:
             parser.error('Original H7 checker identity differs: '+name)
     for name,pin in provenance['input_hashes'].items():
         path=source/'reported_results/H7'/name
         if not path.is_file() or sha256(path.read_bytes()).hexdigest()!=pin:
             parser.error('Pinned H7 aggregate identity does not match: '+name)
-    independent=source/'acquisition/independent/independent_h7.py'
+    independent=support/'acquisition/independent/independent_h7.py'
     if not independent.is_file():parser.error('Original independent H7 checker is required in --source-repository')
     lock={line.split('==')[0]:line.split('==')[1] for line in (ROOT/'requirements-complete-linux-py312.txt').read_text().splitlines() if '==' in line}
     packages={};missing=[]
@@ -62,7 +85,10 @@ def main():
       'commands':[],'dependency_lock_matched':True,'models_fitted':0,'microdata_accessed':False,'empirical_reexecution':False,
       'new_public_release_or_deposit':False,'source_repository':str(source),'input_hashes':provenance['input_hashes'],
       'original_support_file_sha256':provenance['original_support_file_sha256'],
-      'module_file_sha256':{path.name:sha256(path.read_bytes()).hexdigest() for path in sorted(ROOT.iterdir()) if path.is_file()}}
+      'support_source':'packaged historical pair' if support==ROOT/'historical_support' else 'external original release',
+      'module_file_sha256':{path.name:sha256(path.read_bytes()).hexdigest() for path in sorted(ROOT.iterdir()) if path.is_file()},
+      'review_graphics_overlay_sha256':sha256(review_overlay_path.read_bytes()).hexdigest() if review_overlay else None,
+      'historical_provenance_preserved':True}
     def save():
         path=out/'H7_REPRODUCTION_RECEIPT.json';tmp=path.with_suffix('.tmp')
         tmp.write_text(json.dumps(receipt,indent=2)+'\n');os.replace(tmp,path)
@@ -84,8 +110,12 @@ def main():
         call('aggregate_contracts',[ROOT/'check_aggregate_contracts.py','--source-repository',source,'--report',out/'H7_AGGREGATE_CONTRACTS.json','--cost-table',out/'H7_RAW_COST_SENSITIVITY.csv'])
         call('build_capacity',[ROOT/'build_h7_capacity.py','--input',input_csv,'--output',derived])
         call('verify_capacity',[ROOT/'verify_h7_capacity.py','--input',input_csv,'--derived',derived,'--report',out/'H7_CAPACITY_QA.json'])
+        if review_overlay:
+            call('clean_capacity_metadata',[ROOT.parent/'figures/sanitise_figure_metadata.py',derived,'--report',out/'H7_FIGURE_METADATA.json'])
+            receipt['intermediate_artwork_receipt']='H7_CAPACITY_QA.json records graphics before metadata cleaning; numerical and coordinate checks are unchanged.'
+            receipt['final_graphic_sha256']={p.name:sha256(p.read_bytes()).hexdigest() for p in sorted(derived.iterdir()) if p.suffix.lower() in {'.pdf','.svg','.png','.odg'}}
         checks=[]
-        for relative,pin in provenance['expected_rebuild_hashes'].items():
+        for relative,pin in rebuild_pins.items():
             digest=sha256((out/relative).read_bytes()).hexdigest()
             checks.append({'path':relative,'sha256':digest,'expected_sha256':pin,'byte_identical':digest==pin})
         receipt['deterministic_rebuild_checks']=checks

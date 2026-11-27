@@ -12,7 +12,7 @@ Retained computational evidence records thirty-nine checks against the historica
 
 ## Plot the pooled results: current Figures S2 and S3
 
-Run the following commands from `legacy/`, using the pinned environment documented at the repository root. Keep new outputs outside the repository. The plotting source retains its historical export stems; the current six-figure generator maps them to Figures S2 and S3:
+Run the following commands from `legacy/`, using the pinned environment documented at the repository root. Keep new outputs outside the repository. The plotting source retains its historical export stems; the root figure generator maps them to Figures S2 and S3:
 
 ```sh
 python -m pip install -r requirements-figures.txt

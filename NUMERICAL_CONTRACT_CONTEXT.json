@@ -1,0 +1,28 @@
+{
+  "schema": "papere.phase5.numerical-contract-context.v1",
+  "historical_protocol_and_addendum_bytes_preserved": true,
+  "run_status_numerical_addendum_sha256_role": "Historical H7 A02 protocol linkage, not a declaration that the effective candidate retains the global boundary tolerance.",
+  "historical_A02_sha256": "a929627cd20b85b0323db7da2c33eebe956889ba186d30f5ec1abeea02a652d6",
+  "effective_candidate_primitive_sha256": "2765687b5f8a4db7cf4da3fcf3d00f4f04b2205b4406659462c89a36797ff7fb",
+  "effective_rules": {
+    "capacity_inverse": "Match the target to each first attaining positive-case block using a local boundary tolerance of 64 × machine epsilon × max(target, local cumulative case mass). Use the actual target for interior interpolation. Clamp above the last boundary only within its scale-relative tolerance. Zero maps to zero and positive targets with zero total case mass raise an error.",
+    "band": "Test strict positive-length overlap on exact binary64 input ratios, with clipped endpoints. All establishments in a score tie are queried together.",
+    "guards": "Require finite totals. Reject positive unrepresentable outputs including inverse quotas that underflow. Tolerance controls case-mass comparisons; a near-plateau case tolerance can correspond to a larger capacity difference.",
+    "allocation": "Use integer-ratio weights and exact target/pool mass to select score blocks. The returned marginal probability is binary64. Represented positive mass or required block probability lost to underflow raises an error."
+  },
+  "independent_checker_inverse": "h7_capacity/historical_support retains the published original comparator and primitive pair for the release parity test. For the candidate’s strict rational sensitivity, use acquisition/independent/check_empirical_inverse.py.",
+  "fit_protocol": "C=1 logistic, fixed tree settings, cohort, country splits, seeds, band menu and quotas unchanged; no substantive estimator change.",
+  "empirical_candidate_check": {
+    "H7_fits": 268,
+    "unchanged_fit_locks": 67,
+    "H7_tables_byte_identical_with_archived": 1,
+    "H7_tables_compared": 12,
+    "H7_discrete_changes": 0,
+    "max_abs_H7_output_difference": 8.664e-12,
+    "reported_precision_values_checked": 420,
+    "policy_sequences_matched": 384,
+    "tested_raw_input": "WLD_2019-2023_FAT_v01_M",
+    "role": "Differences refer to independently compared historical/candidate result tables, not an exact-inverse theorem."
+  },
+  "strict_inverse_sensitivity": "Compare the supplied aggregate reference in h7_capacity/diagnostics/inverse_on_empirical_targets.json with an authorised rerun of acquisition/independent/check_empirical_inverse.py. Rounded target arguments and the unrounded sum of products of stored binary64 allocations and weights define different comparisons."
+}
