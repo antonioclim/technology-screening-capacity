@@ -1,6 +1,6 @@
 # Data boundary
 
-The candidate supplies source code, public protocols, statistical aggregates and the source materials for three main and five supplementary figures. The manuscript and submission documents are distributed separately.
+This software distribution supplies source code, public protocols, statistical aggregates and the source materials for three main and five supplementary figures. The associated [research materials and reproducibility supplements](https://doi.org/10.5281/zenodo.24620357) provide the aggregate-table collection and companion modules. The manuscript and submission documents are distributed separately.
 
 ## Included outputs
 

@@ -1,8 +1,10 @@
 cff-version: 1.2.0
-message: "Cite software version 1.2.0 and its version DOI when supplied by the corresponding archive record. See RELEASE_STATE.json for the packaging record and LICENSES.md for component terms."
+message: "Cite the archived software release 1.2.0 using the DOI below. The main branch includes maintenance documented in CHANGELOG.md; record the commit when using a later checkout. See LICENSES.md for component terms."
 title: "Technology screening and capacity analysis software"
 type: software
 version: "1.2.0"
+doi: "10.5281/zenodo.24607471"
+date-released: "2026-11-28"
 repository-code: "https://github.com/antonioclim/technology-screening-capacity"
 authors:
   - family-names: Clim

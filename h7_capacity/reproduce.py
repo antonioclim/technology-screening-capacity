@@ -17,10 +17,37 @@ import json
 import os
 from pathlib import Path
 import platform
+import re
 import subprocess
 import sys
 
 ROOT=Path(__file__).resolve().parent
+
+
+def requirement_pins(entry):
+    """Read exact pins and relative -r includes from the complete entry point."""
+    pins={};names={};active=set()
+    def read(path):
+        path=path.resolve()
+        if path in active:
+            raise ValueError('Cyclic requirements include: '+str(path))
+        active.add(path)
+        for number,line in enumerate(path.read_text(encoding='utf-8').splitlines(),1):
+            line=line.split('#',1)[0].strip()
+            if not line:continue
+            parts=line.split()
+            if len(parts)==2 and parts[0] in {'-r','--requirement'}:
+                read(path.parent/parts[1]);continue
+            match=re.fullmatch(r'([A-Za-z0-9][A-Za-z0-9_.-]*)==([A-Za-z0-9][A-Za-z0-9.+!_-]*)',line)
+            if not match:
+                raise ValueError(f'Expected an exact dependency pin or -r include at {path}:{number}')
+            name,pin=match.groups();key=re.sub(r'[-_.]+','-',name).lower()
+            if key in names and pins[names[key]]!=pin:
+                raise ValueError('Conflicting dependency pins for '+name)
+            if key not in names:names[key]=name;pins[name]=pin
+        active.remove(path)
+    read(entry)
+    return pins
 
 
 def main():
@@ -71,18 +98,22 @@ def main():
             parser.error('Pinned H7 aggregate identity does not match: '+name)
     independent=support/'acquisition/independent/independent_h7.py'
     if not independent.is_file():parser.error('Original independent H7 checker is required in --source-repository')
-    lock={line.split('==')[0]:line.split('==')[1] for line in (ROOT/'requirements-complete-linux-py312.txt').read_text().splitlines() if '==' in line}
+    dependency_entry=ROOT.parent/'requirements-reproducibility.txt'
+    install_advice='Install requirements-reproducibility.txt from the repository root in a separate Python 3.12 environment.'
+    try:lock=requirement_pins(dependency_entry)
+    except (OSError,ValueError) as error:parser.error('Cannot read the complete dependency pins: '+str(error)+'. '+install_advice)
     packages={};missing=[]
     for name,pin in lock.items():
         try:packages[name]=importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:missing.append(name+'=='+pin)
-    if missing:parser.error('Missing dependencies: '+', '.join(missing)+'. Install h7_capacity/requirements-complete-linux-py312.txt in a separate Python 3.12 environment.')
+    if missing:parser.error('Missing dependencies: '+', '.join(missing)+'. '+install_advice)
     mismatches={name:{'expected':pin,'installed':packages[name]} for name,pin in lock.items() if packages[name]!=pin}
-    if mismatches:parser.error('Dependency versions differ from the tested lock: '+json.dumps(mismatches)+'. Use h7_capacity/requirements-complete-linux-py312.txt.')
+    if mismatches:parser.error('Dependency versions differ from the tested lock: '+json.dumps(mismatches)+'. '+install_advice)
     out.mkdir(parents=True);(out/'logs').mkdir();derived=out/'derived'
     receipt={'status':'RUNNING','scope':'Pinned H7 aggregate derivation, figure authoring and synthetic numerical checks',
       'started_utc':datetime.now(timezone.utc).isoformat(),'runtime':{'python':platform.python_version(),'platform':platform.platform(),'packages':packages},
       'commands':[],'dependency_lock_matched':True,'models_fitted':0,'microdata_accessed':False,'empirical_reexecution':False,
+      'dependency_entry_point':'requirements-reproducibility.txt',
       'new_public_release_or_deposit':False,'source_repository':str(source),'input_hashes':provenance['input_hashes'],
       'original_support_file_sha256':provenance['original_support_file_sha256'],
       'support_source':'packaged historical pair' if support==ROOT/'historical_support' else 'external original release',

@@ -1,6 +1,10 @@
-# Technology measurement under fixed screening capacity
+# Historical pooled-capacity and coding-transfer analyses
 
-This directory contains the original pooled-capacity and coding-transfer analyses for *Which Firms Make the List? Technology Measurement under Fixed Screening Capacity* by Antonio Clim. It includes analysis code, tests, reported aggregates, an independent empirical verifier and plotting scripts. For the current conditional and acquisition analyses, start with the [repository README](../README.md).
+This directory preserves the original pooled-capacity and coding-transfer analyses developed under the earlier working title *Which Firms Make the List? Technology Measurement under Fixed Screening Capacity*. It includes analysis code, tests, reported aggregates, an independent empirical verifier and plotting scripts. The current study is *Technology Measurement and the Limits of Capacity Substitution in Firm Screening*. For its conditional and acquisition analyses, start with the [repository README](../README.md).
+
+## Citation and historical metadata
+
+The local `CITATION.cff` belongs to this historical component; its preparation labels and title do not identify the current software release. Use the [root citation](../CITATION.cff) and the [archived software 1.2.0 DOI](https://doi.org/10.5281/zenodo.24607471) for the current distribution. Record the commit when using a later checkout of the main branch. The local historical citation and inherited notices remain preserved as provenance.
 
 ## Evidence and allocation contracts
 
@@ -12,11 +16,11 @@ Retained computational evidence records thirty-nine checks against the historica
 
 ## Plot the pooled results: current Figures S2 and S3
 
-Run the following commands from `legacy/`, using the pinned environment documented at the repository root. Keep new outputs outside the repository. The plotting source retains its historical export stems; the root figure generator maps them to Figures S2 and S3:
+Run the following commands from `legacy/`, using the Python 3.12 environment documented at the repository root. Keep new outputs outside the repository. These examples use the current pooled plotting source, which retains the historical export stems without adding personal author metadata. The root figure generator maps those stems to Figures S2 and S3:
 
 ```sh
-python -m pip install -r requirements-figures.txt
-python -B plot_capacity.py --results reported_results/pooled --output /private/new-pooled-figures
+python -m pip install -r ../requirements-reproducibility.txt
+python -B ../figures/sources/plot_pooled.py --results reported_results/pooled --output /private/new-pooled-figures
 ```
 
 The reported results are under `reported_results/pooled` and `reported_results/deletion`. The command above reproduces graphical exports from reported numerical CSVs. For a new calculation directly from the original microdata, use the next route.
@@ -24,9 +28,9 @@ The reported results are under `reported_results/pooled` and `reported_results/d
 ## Recompute pooled results directly from the original FAT input
 
 ```sh
-python -m pip install -r requirements-analysis.txt
+python -m pip install -r ../requirements-reproducibility.txt
 python -B run_raw_pooled.py --microdata /private/WLD_2019-2023_FAT_v01_M_CSV.zip --frozen-module transfer/extractor/vendor/upstream/run_e4_frozen_analysis_v1.0.2.py --protocol transfer/protocol/H1_PROTOCOL.json --deletion-core rebuild_x10_bounds.py --output /private/new-raw-pooled
-python -B plot_capacity.py --results /private/new-raw-pooled/capacity --output /private/new-raw-pooled-figures
+python -B ../figures/sources/plot_pooled.py --results /private/new-raw-pooled/capacity --output /private/new-raw-pooled-figures
 ```
 
 This route needs no private X04, X06, X07 or X10 input export. It checks the original ZIP/member identities and sample fingerprints, reconstructs the required event masses and uses the original numerical capacity and deletion-bound functions. It preserves the historical sensitivity-bound calculation rather than replacing it with a different raw-data analysis. `RAW_POOLED_README_EN.md` describes the exact scope and output checks. The separate archived-input route remains available in `run_capacity.py`; its four input exports stay private, and its embedded hash checks have not been weakened.
@@ -47,7 +51,7 @@ The low average three-group loss at half capacity is not a bound on individual-s
 Obtain the original World Bank archive through an appropriate access route and keep it outside this package. The expected container is `WLD_2019-2023_FAT_v01_M_CSV.zip`, SHA-256 `6d77d3ffb9dcef2ca4534e1c438ddd2e0b357eb852e6c5b48aa5fa6c3cbe2f0e`; its pooled CSV hash is independently checked. The survey DOI is [10.48529/assd-3j65](https://doi.org/10.48529/assd-3j65), not a DOI for this software.
 
 ```sh
-python -m pip install -r requirements-analysis.txt
+python -m pip install -r ../requirements-reproducibility.txt
 python -B transfer/run_transfer_from_raw.py --microdata /private/WLD_2019-2023_FAT_v01_M_CSV.zip --output /private/new-transfer-run
 python -B transfer/verify_empirical_rows.py --microdata /private/WLD_2019-2023_FAT_v01_M_CSV.zip --protocol transfer/protocol/H1_PROTOCOL.json --canonical-run /private/new-transfer-run --output /private/new-independent-check.json
 ```

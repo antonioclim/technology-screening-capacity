@@ -2,8 +2,10 @@
 
 Scriptul recalculează media cu ponderi egale între țările raportate și intervalele exacte ale politicilor pentru ambele modele, toate cele patru cote, două măsuri ale efortului de interogare și meniurile cu șase și șapte politici. India este deja o singură unitate în intrarea la nivel de țară. Cele 12 configurații sunt media integrală și fiecare dintre cele 11 omiteri.
 
+Din rădăcina depozitului, rulează comanda de mai jos. Directorul de ieșire trebuie să fie nou și situat în afara depozitului.
+
 ```bash
-python3 audit_frontier_sensitivity.py --input country_policy_results.csv --outdir rezultate_noi
+python -B h7_capacity/country_deletion_sensitivity.py --input h7_capacity/diagnostics/input/country_policy_results.csv --outdir ../country_omission_check
 ```
 
 Intrarea este agregatul H7 de 616 rânduri, cu SHA256 `837bb28022c93bad2e4016c4550b1ba79f1cc3666917e046d00490c5bf579505`. Scriptul folosește numai biblioteca standard Python. Valorile zecimale sunt interpretate ca raționale exacte. Intersecțiile inegalităților sunt confruntate cu ordinea utilităților la toate intersecțiile nenegative, în fiecare interval deschis și în coada nelimitată.
@@ -16,4 +18,12 @@ La logistic și cota de 50%, în meniul cu șase politici și efort ponderat, el
 
 Politicile cu același interval optim sunt afișate împreună, cu `=` între ele. Simbolul `>` indică succesiunea pe măsură ce penalizarea crește, nu dominanța unei politici asupra alteia. Patru meniuri conțin egalitatea dintre Band_0.1 și Band_0.25 după eliminarea Georgiei la arbore și cota de 35%.
 
-Omiterea păstrează predicțiile și alocările estimate anterior. Nu reantrenează modelele, nu modifică selectorul și nu produce intervale de încredere. Rezultatele complete păstrează fiecare țară, politică și interval gol. Verificarea externă a tuturor intervalelor se află în `evidence/independent_review` din pachetul fazei.
+Omiterea păstrează predicțiile și alocările estimate anterior. Nu reantrenează modelele, nu modifică selectorul și nu produce intervale de încredere. Rezultatele complete păstrează fiecare țară, politică și interval gol. Fișierul `FRONTIER_SENSITIVITY_RECEIPT.json` din directorul de ieșire consemnează identitatea intrării, numărul meniurilor și verificările efectuate.
+
+Pentru refacerea diagnosticelor agregate și compararea automată a celor șapte CSV-uri rezultate cu referințele livrate, folosește comanda de mai jos, tot din rădăcina depozitului:
+
+```bash
+python -B reproduce.py --mode diagnostics --output ../new_diagnostics
+```
+
+Această rută include analiza omiterilor, verificarea separată a regimurilor pentru meniurile complete și diagnosticele selectorului. Rapoartele sunt scrise în directorul nou de ieșire.

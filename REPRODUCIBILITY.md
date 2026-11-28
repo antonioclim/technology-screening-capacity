@@ -1,6 +1,8 @@
 # Technology screening and capacity analysis software — reproducibility guide
 
-This distribution is software version 1.2.0, accompanying *Technology Measurement and the Limits of Capacity Substitution in Firm Screening*. It derives from the verified complete distribution with SHA-256 `ce29e9470e4f1f743f9594fe729dee74956db7b0a6b91c58964f11f5737dd122`. Final preparation aligned documentation and release metadata; scientific code, inputs, numerical outputs, graphics and rights notices are unchanged. [RELEASE_STATE.json](RELEASE_STATE.json) records the archive as prepared for release on 27 November 2026. Publication details and any exact version DOI are supplied by the corresponding external release and archival record.
+This guide describes the maintained `main` branch of the software accompanying *Technology Measurement and the Limits of Capacity Substitution in Firm Screening*. The latest archived release is **1.2.0**, published on 28 November 2026 with DOI [10.5281/zenodo.24607471](https://doi.org/10.5281/zenodo.24607471). Use the `v1.2.0` tag or that archive for the released files. Later documentation and dependency-check maintenance is recorded under **Unreleased** in [CHANGELOG.md](CHANGELOG.md); record the commit when using a later checkout.
+
+The archived release derives from the verified complete distribution with SHA-256 `ce29e9470e4f1f743f9594fe729dee74956db7b0a6b91c58964f11f5737dd122`. Its final preparation aligned documentation and release metadata. [RELEASE_STATE.json](RELEASE_STATE.json) preserves the packaging state on 27 November 2026. Subsequent maintenance preserves the scientific algorithms, inputs, numerical outputs, graphics and licence grants.
 
 ## Numerical and graphics provenance
 
@@ -32,7 +34,7 @@ PYTHONDONTWRITEBYTECODE=1 python -B reproduce.py --mode all \
   --output ../new_full_reproduction
 ```
 
-This runs the corrected H4/H5/H7 engines, declared checks, diagnostics and figure generation. Its figures use archived reporting coordinates. The separately supplied H8 and H9 packages reproduce their own analyses; they are not part of this software tree.
+This runs the corrected H4/H5/H7 engines, declared checks, diagnostics and figure generation. Its figures use archived reporting coordinates. The H8 and H9 packages reproduce their own analyses and are distributed through the companion collection linked below.
 
 ## Figures and the historical aggregate derivative
 
@@ -43,4 +45,6 @@ python -B h7_capacity/reproduce.py --output ../new_historical_capacity
 
 Add `--native-export` to the first command to export all eight ODG drawings through LibreOffice. These commands do not fit empirical models. The historical command verifies aggregate capacity tables and graphical coordinates while preserving the historical numerical comparator. Outputs stay outside the source tree, so the integrity check remains valid.
 
-The accompanying H7, H8 and H9 archives are manuscript supplements with their own instructions. H8 and H9 remain separate from this software tree. Historical validation and publication evidence retain their original scope. The root release record describes the archive at packaging. An exact version DOI may be associated with these unchanged bytes externally; it need not be inserted into the archive before release.
+## Companion research materials
+
+[Research materials and reproducibility supplements, version 1.0.0](https://doi.org/10.5281/zenodo.24620357), provide two archives: `technology-screening-research-materials.zip` and `technology-screening-reproducibility.zip`. The latter contains `screening-capacity-reproduction.zip` (H7), `capacity-composition-analysis.zip` (H8) and `country-context-analysis.zip` (H9), each with its own instructions. H8 and H9 remain separate from this software tree. Historical validation and publication evidence retain their original scope; the root release record describes the archived software at packaging.

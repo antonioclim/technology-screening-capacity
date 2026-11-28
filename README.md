@@ -1,8 +1,14 @@
 # Technology screening and capacity analysis software
 
-Analysis software for *Technology Measurement and the Limits of Capacity Substitution in Firm Screening*, by Antonio Clim. This distribution is software version 1.2.0, prepared for release on 27 November 2026. The [published predecessor](https://doi.org/10.5281/zenodo.24186153) is version 1.1.0; its DOI identifies that earlier version. The [release record](RELEASE_STATE.json) describes this archive at packaging. The [version release page](https://github.com/antonioclim/technology-screening-capacity/releases/tag/v1.2.0) carries the corresponding publication information.
+Software developed by Antonio Clim for *Technology Measurement and the Limits of Capacity Substitution in Firm Screening*. The latest archived software release is **1.2.0**, published on 28 November 2026: [version DOI](https://doi.org/10.5281/zenodo.24607471) · [GitHub release](https://github.com/antonioclim/technology-screening-capacity/releases/tag/v1.2.0). The [software concept DOI](https://doi.org/10.5281/zenodo.24000395) identifies the release series.
 
-Start with [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the complete dependency entry point and commands. The numerical conventions are documented in [NUMERICAL_CONTRACT_CONTEXT.json](NUMERICAL_CONTRACT_CONTEXT.json). The H8 capacity-and-composition and H9 country-context packages are separate supplements and are not included in this software tree.
+The `main` branch includes subsequent documentation and dependency-check maintenance recorded under **Unreleased** in [CHANGELOG.md](CHANGELOG.md). The `v1.2.0` tag and its published archives retain the released files. This maintenance preserves the scientific algorithms, survey inputs, reported results and artwork. Record the commit when using a later checkout.
+
+Start with [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the complete dependency entry point and commands. The numerical conventions are documented in [NUMERICAL_CONTRACT_CONTEXT.json](NUMERICAL_CONTRACT_CONTEXT.json).
+
+## Research materials and supplements
+
+[Research materials and reproducibility supplements, version 1.0.0](https://doi.org/10.5281/zenodo.24620357), contain the aggregate-table collection and the screening-capacity, capacity-and-composition and country-context modules. The H8 and H9 modules are distributed in that collection separately from this software tree. The collection has its own version and DOI; its [concept DOI](https://doi.org/10.5281/zenodo.24620356) identifies the collection series.
 
 ## Reproduction
 
@@ -69,8 +75,8 @@ The original pooled comparison uses 14,412 establishments and a single pooled qu
 | `reported_results/` and `figures/` | Supplied aggregate tables, editable drawings, previews and plotting scripts |
 | `docs/` | Protocol provenance and historical validation |
 
-The [component licence map](LICENSES.md) identifies the author-owned MIT code, CC BY 4.0 documentation/figures and third-party terms. The underlying survey data have separate access conditions. The root [citation metadata](CITATION.cff) and [file checksums](SHA256SUMS.txt) identify this 1.2.0 distribution. From a clean extraction, run `python -B verify_files.py` to check every file and reject extra entries. The original [1.1.0 metadata](provenance/v1.1.0/PUBLISHED_BASELINE.json) describe the historical archive.
+The [component licence map](LICENSES.md) identifies the author-owned MIT code, CC BY 4.0 documentation/figures and third-party terms. The underlying survey data have separate access conditions. The root [citation metadata](CITATION.cff) identify the archived software release; the [file checksums](SHA256SUMS.txt) identify this checkout. From a clean extraction, run `python -B verify_files.py` to check every file and reject extra entries. The original [1.1.0 metadata](provenance/v1.1.0/PUBLISHED_BASELINE.json) describe the historical archive.
 
 ## Validation and release provenance
 
-`RELEASE_VALIDATION.json`, `NUMERICAL_CONTRACT_CONTEXT.json` and `provenance/v1.1.0/` retain historical evidence from the underlying scientific validation and earlier publication. Their historical labels and dates identify those records. The final preparation of this archive changed current documentation and release metadata only; it did not rerun the empirical analysis or native figure export. `DISTRIBUTION_CHANGES.json` identifies the source distribution and the preparation changes. A DOI assigned to this exact version can be associated with the unchanged archive in the Zenodo record and the GitHub release description. The archive need not be rebuilt merely to insert that DOI into its own files. Cite the version DOI shown by the corresponding software record when available.
+`RELEASE_VALIDATION.json`, `NUMERICAL_CONTRACT_CONTEXT.json` and `provenance/v1.1.0/` retain historical evidence from the underlying scientific validation and earlier publication. Their historical labels and dates identify those records. The preparation of the archived 1.2.0 release changed documentation and release metadata only; it did not rerun the empirical analysis or native figure export. `DISTRIBUTION_CHANGES.json` identifies that preparation, and [RELEASE_STATE.json](RELEASE_STATE.json) preserves its state on 27 November 2026. Those records describe packaging, while the published release is identified by DOI [10.5281/zenodo.24607471](https://doi.org/10.5281/zenodo.24607471). Subsequent maintenance of `main` is documented in the changelog.

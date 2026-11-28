@@ -1,8 +1,17 @@
 # Changelog
 
-## 1.2.0
+## Unreleased — maintenance of the main branch
 
-This version consolidates the corrected numerical workflow and the complete reproducibility distribution. The archive was prepared for release on 27 November 2026; publication details belong to its GitHub release and archival record.
+- Add the published software DOI and release date to the citation and current documentation, with links to the companion research-materials collection.
+- Correct the figure dependency instructions and country-omission commands, and clarify the scope of historical metadata and graphics adaptations.
+- Direct the legacy pooled-plot examples to the current plotting source and identify the legacy citation file as historical component metadata.
+- Check the graphics metadata dependency before starting the historical H7 workflow and direct dependency-recovery instructions to the complete reproducibility requirements.
+
+This maintenance preserves the scientific algorithms, numerical inputs, reported results, artwork and licence grants. The `v1.2.0` tag and its published archives remain unchanged. A checkout of the maintained main branch should be identified by its commit as well as the archived software citation.
+
+## 1.2.0 — 28 November 2026
+
+This version consolidates the corrected numerical workflow and the complete reproducibility distribution. The archive was prepared on 27 November 2026 and published on 28 November 2026 with DOI [10.5281/zenodo.24607471](https://doi.org/10.5281/zenodo.24607471).
 
 - Apply exact score-block allocation boundaries in the acquisition, conditional and follow-up paths, with local inverse tolerance and underflow guards.
 - Provide aggregate policy-menu, country-omission and band-selection diagnostics, endpoint tests and a separate empirical comparison with strict inverse conventions.
@@ -11,7 +20,7 @@ This version consolidates the corrected numerical workflow and the complete repr
 - Include the checked graphics metadata helper and the complete dependency entry point.
 - Use one source distribution with descriptive public names and current release metadata.
 
-The frozen reporting tables retain their historical values. The corrected empirical workflow can change numerical cells at computational precision and the near-zero H4 sign counts described in README.md and NUMERICAL_CONTRACT_CONTEXT.json. H8 and H9 are distributed separately. No new empirical computation was performed for this release packaging.
+The frozen reporting tables retain their historical values. The corrected empirical workflow can change numerical cells at computational precision and the near-zero H4 sign counts described in README.md and NUMERICAL_CONTRACT_CONTEXT.json. H8 and H9 are distributed in the separate [research-materials and reproducibility collection, version 1.0.0](https://doi.org/10.5281/zenodo.24620357). No new empirical computation was performed for this release packaging.
 
 ## 1.1.0
 

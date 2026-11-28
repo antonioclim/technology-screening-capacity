@@ -1,10 +1,13 @@
 # Article figures
 
-From the repository root, with the packages in `requirements.txt`, run:
+From the repository root, in the Python 3.12 environment described in [the reproducibility guide](../REPRODUCIBILITY.md), install the complete dependencies and run:
 
 ```sh
+python -m pip install -r requirements-reproducibility.txt
 python -B reproduce.py --mode figures --output ../new_figures
 ```
+
+This entry point includes PyMuPDF, which the graphics metadata checks require.
 
 The eight figures are written to `new_figures/figures/{png,pdf,svg,odg}`. The original six are regenerated with their plotting scripts and paired with the supplied editable Draw sources. Figure 3 and its Draw source are built from the archived policy summaries. Figure S5 and its Draw/SVG sources are built from recomputed country-omission intervals. With LibreOffice Draw and Poppler installed, the S5 PDF and PNG are exported afresh. On a machine without these optional applications, the command checks the regenerated SVG against the reference and verifies the supplied S5 PDF and PNG by SHA-256 before copying those two formats. Each format's origin is recorded in `FIGURE_REPLAY_QA.json`.
 
